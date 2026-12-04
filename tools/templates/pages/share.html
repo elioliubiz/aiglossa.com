@@ -75,7 +75,7 @@
 (function(){"use strict";
   var UI=JSON.parse(document.getElementById("ui").textContent),host=location.hostname,api=(host==="localhost"||host==="127.0.0.1")?"/api":host.indexOf("staging.aiglossa.com")>=0?"https://dev.staging.aiglossa.com":"https://api.aiglossa.com";
   var audio=new Audio();audio.preload="metadata";var track=null,raf=0,active=-2;
-  function call(id,token){return fetch(api+"/ai/music/public/"+id,{method:"POST",headers:{"Content-Type":"application/json","X-Client":"web"},body:JSON.stringify({app_key:"tools",device:"share-"+Date.now(),timestamp:Math.floor(Date.now()/1000),t:token})}).then(function(r){return r.json()})}
+  function call(id,token){return fetch(api+"/ai/music/public",{method:"POST",headers:{"Content-Type":"application/json","X-Client":"web"},body:JSON.stringify({track_id:id,app_key:"tools",device:"share-"+Date.now(),timestamp:Math.floor(Date.now()/1000),t:token})}).then(function(r){return r.json()})}
   function esc(s){var d=document.createElement("div");d.textContent=s||"";return d.innerHTML}function fmt(s){s=isFinite(s)?Math.max(0,s):0;return Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0")}
   function legacyCopy(text){return new Promise(function(resolve,reject){var t=document.createElement("textarea");t.value=text;t.setAttribute("readonly","");t.style.position="fixed";t.style.opacity=0;t.style.pointerEvents="none";document.body.appendChild(t);t.select();t.setSelectionRange(0,t.value.length);var ok=false;try{ok=document.execCommand("copy")}catch(e){}t.remove();if(ok)resolve();else reject(Error("copy failed"))})}
   function copy(text){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(text).catch(function(){return legacyCopy(text)});return legacyCopy(text)}

@@ -16,7 +16,7 @@
     if (previous && new URL(previous).origin === location.origin && previous.indexOf("/food/") >= 0) history.back();
     else location.href = "../";
   }
-  function thumb(id, box) { fetch(API + "/ai/food/scan/" + id + "/image", {method:"POST",credentials:"include",headers:{"Content-Type":"application/json","X-Client":"web"},body:JSON.stringify({app_key:"tools",feature:"food-scan",device:device,timestamp:Math.floor(Date.now()/1000)})}).then(function(r){return r.ok?r.blob():null}).then(function(blob){if(!blob)return;var url=URL.createObjectURL(blob);urls.push(url);box.innerHTML='<img src="'+url+'" alt="'+esc(UI.image_alt)+'">'}).catch(function(){}); }
+  function thumb(id, box) { fetch(API + "/ai/food/scan/image", {method:"POST",credentials:"include",headers:{"Content-Type":"application/json","X-Client":"web"},body:JSON.stringify({scan_id: id, app_key:"tools",feature:"food-scan",device:device,timestamp:Math.floor(Date.now()/1000)})}).then(function(r){return r.ok?r.blob():null}).then(function(blob){if(!blob)return;var url=URL.createObjectURL(blob);urls.push(url);box.innerHTML='<img src="'+url+'" alt="'+esc(UI.image_alt)+'">'}).catch(function(){}); }
   document.getElementById("historyBack").onclick = goBack;
   call("/wallet/summary", {}).then(function (account) {
     if (account.code !== 200) { login(); return null; }

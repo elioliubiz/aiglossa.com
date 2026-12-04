@@ -112,7 +112,7 @@
     var attempts = 0;
     var tick = function () {
       attempts++;
-      call("/ai/skin/scan/" + id, {}).then(function (d) {
+      call("/ai/skin/scan/detail", { scan_id: id }).then(function (d) {
         if (d.code !== 200 || !d.data) { setScanning(false); toast(d.msg || UI.scan_failed); return; }
         var row = d.data;
         if (row.status === "done") { setScanning(false); location.href = "result/?id=" + encodeURIComponent(row.id); return; }
@@ -253,10 +253,10 @@
     for (var i = 0; i < products.length; i++) {
       if (imageFor(i)) continue;
       jobs.push((function (index) {
-        return fetch(API + "/ai/skin/scan/" + row.id + "/image?index=" + index, {
+        return fetch(API + "/ai/skin/scan/image", {
           method: "POST", credentials: "include",
           headers: { "Content-Type": "application/json", "X-Client": "web" },
-          body: JSON.stringify({ app_key: "tools", feature: FEATURE, device: device, timestamp: Math.floor(Date.now() / 1000) })
+          body: JSON.stringify({scan_id: row.id, index: index,  app_key: "tools", feature: FEATURE, device: device, timestamp: Math.floor(Date.now() / 1000) })
         }).then(function (r) { return r.ok ? r.blob() : null; }).then(function (blob) {
           if (blob) state.images[index] = URL.createObjectURL(blob);
         }).catch(function () {});
@@ -293,10 +293,10 @@
     var jobs = [];
     for (var i = 0; i < Math.min(count, 3); i++) {
       jobs.push((function (index) {
-        return fetch(API + "/ai/skin/scan/" + id + "/image?index=" + index, {
+        return fetch(API + "/ai/skin/scan/image", {
           method: "POST", credentials: "include",
           headers: { "Content-Type": "application/json", "X-Client": "web" },
-          body: JSON.stringify({ app_key: "tools", feature: FEATURE, device: device, timestamp: Math.floor(Date.now() / 1000) })
+          body: JSON.stringify({scan_id: id, index: index,  app_key: "tools", feature: FEATURE, device: device, timestamp: Math.floor(Date.now() / 1000) })
         }).then(function (r) { return r.ok ? r.blob() : null; }).then(function (blob) {
           if (!blob) return "";
           var url = URL.createObjectURL(blob); state.historyUrls.push(url); return url;
@@ -311,7 +311,7 @@
     });
   }
   function openHistory(id) {
-    call("/ai/skin/scan/" + id, {}).then(function (d) {
+    call("/ai/skin/scan/detail", { scan_id: id }).then(function (d) {
       if (d.code !== 200 || !d.data) { toast(d.msg || UI.scan_failed); return; }
       var row = d.data; state.scan = row;
       if (row.status === "done") { state.images = []; renderResult(row); } else { toast(row.status === "failed" ? UI.scan_failed : UI.scan_pending); }
@@ -319,7 +319,7 @@
   }
   function share() {
     if (!state.scan) return;
-    call("/ai/skin/scan/" + state.scan.id + "/share", {}).then(function (d) {
+    call("/ai/skin/scan/share", { scan_id: state.scan.id }).then(function (d) {
       if (d.code !== 200 || !d.data) { toast(d.msg || UI.share_failed); return; }
       var url = "https://" + location.host + "/" + LANG + "/skin/share/?token=" + encodeURIComponent(d.data.token);
       if (navigator.share) navigator.share({ title: document.title, url: url }).catch(function () {});
@@ -329,7 +329,7 @@
   }
   function deleteScan() {
     if (!state.scan || !confirm(UI.delete_confirm)) return;
-    call("/ai/skin/scan/" + state.scan.id + "/delete", {}).then(function (d) { if (d.code === 200) { resetScan(); refreshAccount(); } else toast(d.msg || UI.scan_failed); });
+    call("/ai/skin/scan/delete", { scan_id: state.scan.id }).then(function (d) { if (d.code === 200) { resetScan(); refreshAccount(); } else toast(d.msg || UI.scan_failed); });
   }
 
   $("loginBtn").onclick = function (e) { e.preventDefault(); needLogin(); };

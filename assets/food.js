@@ -178,10 +178,10 @@
   }
 
   function imageCall(id) {
-    return fetch(API + "/ai/food/scan/" + id + "/image", {
+    return fetch(API + "/ai/food/scan/image", {
       method: "POST", credentials: "include",
       headers: { "Content-Type": "application/json", "X-Client": "web" },
-      body: JSON.stringify({ app_key: "tools", feature: FEATURE, device: device, timestamp: Math.floor(Date.now() / 1000) })
+      body: JSON.stringify({scan_id: id,  app_key: "tools", feature: FEATURE, device: device, timestamp: Math.floor(Date.now() / 1000) })
     }).then(function (r) { return r.ok ? r.blob() : null; });
   }
 
@@ -237,7 +237,7 @@
     tries = tries || 0;
     if (tries > 40) { setScanning(false); toast(UI.scan_timeout); return; }
     setTimeout(function () {
-      call("/ai/food/scan/" + id, {}).then(function (data) {
+      call("/ai/food/scan/detail", { scan_id: id }).then(function (data) {
         if (data.code === 401) { needLogin(); return; }
         if (data.code !== 200 || !data.data) { setScanning(false); toast(UI.scan_failed); return; }
         var row = data.data;
@@ -493,7 +493,7 @@
 
   function shareScan() {
     if (!state.scan || !state.scan.id) return;
-    call("/ai/food/scan/" + state.scan.id + "/share", {}).then(function (data) {
+    call("/ai/food/scan/share", { scan_id: state.scan.id }).then(function (data) {
       if (data.code !== 200 || !data.data || !data.data.token) { toast(UI.share_failed); return; }
       var report = state.scan.report || {};
       var product = report.product || {};
@@ -512,7 +512,7 @@
   function deleteScan() {
     if (!state.scan || !state.scan.id) return;
     if (!confirm(UI.delete_confirm)) return;
-    call("/ai/food/scan/" + state.scan.id + "/delete", {}).then(function (data) {
+    call("/ai/food/scan/delete", { scan_id: state.scan.id }).then(function (data) {
       if (data.code === 200) { showHome(); loadHistory(); toast(UI.delete); }
       else toast(UI.scan_failed);
     });

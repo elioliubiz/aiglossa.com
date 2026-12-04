@@ -90,10 +90,10 @@
   }
   function loadShareImages(products) {
     return Promise.all(products.map(function (_, i) {
-      return fetch(API + "/ai/skin/share/" + encodeURIComponent(token) + "/image?index=" + i, {
+      return fetch(API + "/ai/skin/share/image", {
         method: "POST", credentials: "include",
         headers: { "Content-Type": "application/json", "X-Client": "web" },
-        body: JSON.stringify({ app_key: "tools", feature: "skin-scan", timestamp: Math.floor(Date.now() / 1000) })
+        body: JSON.stringify({token: token, index: i,  app_key: "tools", feature: "skin-scan", timestamp: Math.floor(Date.now() / 1000) })
       }).then(function (r) { return r.ok ? r.blob() : null; }).then(function (blob) {
         if (blob) shareImages[i] = URL.createObjectURL(blob);
       }).catch(function () {});
@@ -102,7 +102,7 @@
   window.AiglossaSkinReport = { render: function(report, images) { shareImages = images || []; renderShare(report); } };
   if (host === "localhost" || host === "127.0.0.1") window.addEventListener("aiglossa:preview-skin-report", function(event){ if(event.detail&&event.detail.report)window.AiglossaSkinReport.render(event.detail.report,event.detail.images||[]) });
   if (!token) { if (!document.body.classList.contains("result-page")) fail(); return; }
-  call("/ai/skin/share/" + encodeURIComponent(token), {}).then(function (d) {
+  call("/ai/skin/share", { token: token }).then(function (d) {
     if (d.code !== 200 || !d.data) { fail(); return; }
     var report = d.data.report || {}, products = report.products || [];
     loadShareImages(products).then(function () { renderShare(report); });

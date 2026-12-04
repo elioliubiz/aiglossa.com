@@ -1617,7 +1617,7 @@ function musicSegmented(f){var box=document.createElement("div");box.className="
   }
 
   function pollGeneration(id, startedAt) {
-    call("/ai/music/tracks/" + id, {}, true).then(function (d) {
+    call("/ai/music/tracks/detail", { track_id: id }, true).then(function (d) {
       if (d.code === 401) { $("go").disabled = false; sessionOk = false; needLogin(); return; }
       if (d.code !== 200) { setTimeout(function () { pollGeneration(id, startedAt); }, 2500); return; }
       var x = d.data || {};
@@ -1770,7 +1770,7 @@ function musicSegmented(f){var box=document.createElement("div");box.className="
 
   function shareTrackLink(trackId) {
     if (!trackId) return;
-    call("/ai/music/tracks/" + trackId + "/share", {}, true).then(function (d) {
+    call("/ai/music/tracks/share", { track_id: trackId }, true).then(function (d) {
       if (d.code !== 200) { toast(d.msg || UI.err_gen); return; }
       var sharePath = location.pathname.replace(/music\/?$/, "music/share/");
       var link = location.origin + sharePath + "?t=" + trackId + "." + d.data.token;
@@ -1808,7 +1808,7 @@ function musicSegmented(f){var box=document.createElement("div");box.className="
   function loadSharedRecipe() {
     var m = /[?&]from=(\d+)\.([a-f0-9]+)/.exec(location.search);
     if (!m) return;
-    call("/ai/music/public/" + m[1], { t: m[2] }, false).then(function (d) {
+    call("/ai/music/public", { track_id: m[1], t: m[2] }, false).then(function (d) {
       if (d.code !== 200) return;
       pendingSharedRecipe = d.data;
       restoreSharedRecipe();
@@ -1870,7 +1870,7 @@ function musicSegmented(f){var box=document.createElement("div");box.className="
     b.querySelector(".menu-delete").addEventListener("click", function () {
       menu.classList.add("hidden");
       ask(UI.delete_track_confirm, function () {
-        call("/ai/music/tracks/" + it.id + "/delete", {}, true).then(function (d) {
+        call("/ai/music/tracks/delete", { track_id: it.id }, true).then(function (d) {
           if (d.code !== 200) { msg(d.msg || UI.err_gen, "err"); return; }
           mineItems = mineItems.filter(function (x) { return x.id !== it.id; });
           if (current && current.kind === "result" && current.id === it.id) {
