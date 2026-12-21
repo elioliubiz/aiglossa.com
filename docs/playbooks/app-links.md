@@ -1,7 +1,8 @@
 # App 通用链接
 
 统一格式：`https://aiglossa.com/<app_key>/inapp?action=<密封串>`。
-当前产品为 scholan、coeia，各自精确匹配路径；不保留 `/inapp` 兼容入口。
+当前产品为 scholan、coeia、picwell，各自精确匹配路径；不保留 `/inapp` 兼容入口。
+Picwell 的作品动作使用共享协议 `scholan://work?id=<作品 ID>`，只打开当前账号有权查看的作品。
 `action` 是共享 GsNet 密封串，不因产品路径变化而更换加密协议。
 
 ## 维护
@@ -15,4 +16,4 @@
 生产与 staging 均有产品入口重写，AASA 以 JSON 提供；客户端仅关联生产域名。
 部署顺序为 staging 验证后再 production；Apple AASA 缓存可能延迟生效，网页成功不代表系统关联已刷新。
 
-验证安装/未安装、冷启动/热启动，以及两个产品路径不会互相打开。所有发送链接的后台与运营工具都应按目标 app_key 构造路径。
+验证安装/未安装、冷启动/热启动，以及不同产品路径不会互相打开。所有发送链接的后台与运营工具都应按目标 app_key 构造路径。

@@ -20,6 +20,16 @@
             "/": "/coeia/inapp"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "3MF99LAN4K.com.eliobiz.picwell"
+        ],
+        "components": [
+          {
+            "/": "/picwell/inapp"
+          }
+        ]
       }
     ]
   }

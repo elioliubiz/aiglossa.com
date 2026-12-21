@@ -3,7 +3,7 @@
 <body><script>
 /* 语言无关的分流入口；不执行 action，也不把行为串发送给下载平台。 */
 (function () {
-  var apps = ["scholan", "coeia"], supported = ["ar", "de", "en", "es", "fr", "id", "it", "ja", "ko", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"];
+  var apps = ["scholan", "coeia", "picwell"], supported = ["ar", "de", "en", "es", "fr", "id", "it", "ja", "ko", "pt", "ru", "th", "tr", "vi", "zh-Hans", "zh-Hant"];
   var match = location.pathname.match(/^\/([a-z0-9-]+)\/inapp$/);
   if (!match || apps.indexOf(match[1]) < 0) return;
   var code = 'en';

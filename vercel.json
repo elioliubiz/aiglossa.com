@@ -2537,7 +2537,7 @@
       "destination": "/sites/coeia/:path*"
     },
     {
-      "source": "/:app(scholan|coeia)/inapp",
+      "source": "/:app(scholan|coeia|picwell)/inapp",
       "has": [
         {
           "type": "host",
@@ -2547,7 +2547,7 @@
       "destination": "/sites/root/app-link.html"
     },
     {
-      "source": "/:app(scholan|coeia)/inapp",
+      "source": "/:app(scholan|coeia|picwell)/inapp",
       "has": [
         {
           "type": "host",
