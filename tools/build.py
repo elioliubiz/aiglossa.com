@@ -54,6 +54,10 @@ FOOD_ASSETS = (
 FOOD_ASSET_VERSION = "20261103-48"
 GLOBAL_ASSET_VERSION = "20261203-48"
 BRAND_ASSET_VERSION = "20261127-47"
+DOVELI_ASSETS = tuple("doveli/" + name for name in (
+    "site.css", "icon.png", "favicon.png", "favicon.ico", "apple-touch-icon.png",
+    "og.jpg", "story.jpg", "guide.jpg", "color.jpg", "sand.jpg", "done.jpg",
+))
 COEIA_ASSET_VERSION = "20261127-1"
 
 # Coeia has its own product media and stylesheet; do not ship Scholan assets here.
@@ -161,6 +165,8 @@ PAGES = {
     "webpricing": ("pages/pricing-root.html", "ui", "pricing.html"),
     "marketing": ("marketing.html", "marketing", ""),
     "support": ("support.html", "support", "support.html"),
+    "doveli-marketing": ("doveli-marketing.html", "doveli-marketing", ""),
+    "doveli-support": ("doveli-support.html", "doveli-support", "support.html"),
     "coeia-marketing": ("coeia-marketing.html", "coeia-marketing", ""),
     "coeia-support": ("coeia-support.html", "coeia-support", "support.html"),
     "tools": ("tools.html", "tools", ""),
@@ -407,6 +413,8 @@ def switcher_native(depth: int, current: str, page_path: str, languages: dict,
 
 def _site_urls(site: str, spec: dict) -> list[str]:
     """该站点所有可索引页面的路径（不含语言前缀），用于生成 sitemap。"""
+    if spec.get("launched") is False:
+        return []
     guides = {}
     gpath = CONTENT / "guides.json"
     if gpath.exists():
@@ -418,9 +426,9 @@ def _site_urls(site: str, spec: dict) -> list[str]:
 
     urls: list[str] = []
     for page in spec["pages"]:
-        if page in ("brand", "marketing", "tools", "coeia-marketing"):
+        if page in ("brand", "marketing", "tools", "coeia-marketing", "doveli-marketing"):
             urls.append(("", None))
-        elif page == "coeia-support":
+        elif page in ("coeia-support", "doveli-support"):
             urls.append(("support.html", None))
         elif page == "protocol":
             for name in PROTOCOL_PAGES:
@@ -849,6 +857,44 @@ def main() -> int:
                         "current_name": esc(languages[lang]["name"]),
                     }
                 values_builder = brand_values
+            elif page in ("doveli-marketing", "doveli-support"):
+                product = json.loads((CONTENT / "doveli-marketing.json").read_text())
+                launched = spec["launched"]
+                app_url = json.loads((CONTENT / "app-links-registry.json").read_text())["doveli"]["store_url"]
+
+                def doveli_values(lang: str, base: str) -> dict[str, str]:
+                    copy = product[lang]
+                    support = page == "doveli-support"
+                    local = source[lang]
+                    home = f"{base}/{lang}/"
+                    app = {"@type": "SoftwareApplication", "name": "Doveli", "url": home,
+                           "applicationCategory": "EducationalApplication", "operatingSystem": "iOS, iPadOS"}
+                    if launched:
+                        app["downloadUrl"] = app_url
+                    structured = {"@type": "ContactPage", "name": local["title"], "url": home + "support.html",
+                                  "about": app} if support else app
+                    description = local["title"] + " · " + local["sub_title"] if support else copy["description"]
+                    structured.update({"@context": "https://schema.org", "description": description,
+                                       "image": base + "/assets/doveli/og.jpg", "inLanguage": languages[lang]["hreflang"],
+                                       "publisher": {"@type": "Organization", "name": "AIGLOSSA", "url": legal_base,
+                                                     "email": "support@aiglossa.com"}})
+                    return {
+                        **{k: esc(v) for k, v in {**copy, **local}.items() if isinstance(v, str)},
+                        **{f"{image}_{key}": esc(feature[key]) for image, feature in
+                           zip(("guide", "color", "sand"), copy["features"]) for key in ("title", "body")},
+                        "contact_text": local.get("contact_text", ""),
+                        "description": esc(description),
+                        "robots": "index,follow,max-image-preview:large" if launched else "noindex,follow",
+                        "store": f'<a class="button" href="{app_url}">App Store ↗</a>' if launched else "",
+                        "brand_href": f"{legal_base}/{lang}/",
+                        "support_label": esc(SUPPORT_LABELS[lang]),
+                        "legal_privacy": esc(marketing[lang]["legal"]["privacy"]),
+                        "legal_terms": esc(marketing[lang]["legal"]["terms"]),
+                        "legal_privacy_href": f"{legal_base}/{lang}/protocol/privacy.html",
+                        "legal_terms_href": f"{legal_base}/{lang}/protocol/term.html",
+                        "jsonld": '<script type="application/ld+json">' + json.dumps(structured, ensure_ascii=False).replace("</", "<\\/") + '</script>',
+                    }
+                values_builder = doveli_values
             elif page == "coeia-marketing":
                 def coeia_values(lang: str, base: str, source=source) -> dict[str, str]:
                     # Website copy is maintained per language, independently of store metadata.
@@ -1452,7 +1498,7 @@ def main() -> int:
                         shutil.copy2(source_asset, target_assets / name)
             else:
                 target_assets.mkdir(parents=True)
-                names = ROOT_ASSETS if site == "root" else TOOLS_ASSETS if site == "tools" else COEIA_ASSETS if site == "coeia" else SCHOLAN_ASSETS
+                names = ROOT_ASSETS if site == "root" else TOOLS_ASSETS if site == "tools" else DOVELI_ASSETS if site == "doveli" else COEIA_ASSETS if site == "coeia" else SCHOLAN_ASSETS
                 for name in names:
                     source_asset = ASSETS / name
                     if source_asset.exists():

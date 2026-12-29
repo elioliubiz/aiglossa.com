@@ -1,7 +1,8 @@
 # App 通用链接
 
 统一格式：`https://aiglossa.com/<app_key>/inapp?action=<密封串>`。
-当前产品为 scholan、coeia、picwell，各自精确匹配路径；不保留 `/inapp` 兼容入口。
+当前产品为 scholan、coeia、picwell、doveli，各自精确匹配路径；不保留 `/inapp` 兼容入口。
+Doveli 的 `/doveli/inapp` 接受密封前的 `scholan://home`、`scholan://draw` 和 `scholan://guide?id=fish` 等动作。guide 对应 DVG，theme、trace、color、sand 对应 DVI。仅能打开目录公开的内容，客户端按当前权限决定能否使用，不提供购买、外部网页或私人作品动作。
 Picwell 的作品动作使用共享协议 `scholan://work?id=<作品 ID>`，只打开当前账号有权查看的作品。
 `action` 是共享 GsNet 密封串，不因产品路径变化而更换加密协议。
 

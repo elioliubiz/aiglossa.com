@@ -1,0 +1,146 @@
+{
+  "en": {
+    "title": "Doveli Support",
+    "sub_title": "Having trouble? Check below first, or just email us.",
+    "contact_title": "Still stuck?",
+    "contact_text": "Email us at <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "We usually reply within a few business days.",
+    "restore": "How can I restore a purchase?",
+    "answer": "Open Parents, pass the parental check and open Full access. Choose Restore purchases with the Apple Account used for the original purchase."
+  },
+  "zh-Hans": {
+    "title": "Doveli 支持",
+    "sub_title": "遇到问题？先看下面，或者直接写信给我们。",
+    "contact_title": "还是没解决？",
+    "contact_text": "写信给我们：<a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "我们通常会在几个工作日内回复。",
+    "restore": "购买过，如何恢复？",
+    "answer": "进入家长入口，通过验证后打开完整版解锁页。使用购买时的 Apple 账户，点按「恢复购买」。"
+  },
+  "zh-Hant": {
+    "title": "Doveli 支援",
+    "sub_title": "遇到問題？先看下面，或直接寫信給我們。",
+    "contact_title": "還是沒解決？",
+    "contact_text": "寫信給我們：<a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "我們通常會在幾個工作日內回覆。",
+    "restore": "如何回復購買項目？",
+    "answer": "進入家長專區並通過驗證，開啟完整版解鎖頁。使用原先購買的 Apple 帳號，點選「回復購買項目」。"
+  },
+  "ja": {
+    "title": "Doveli サポート",
+    "sub_title": "お困りですか？まず以下をご確認ください。直接メールでも構いません。",
+    "contact_title": "解決しませんか？",
+    "contact_text": "こちらまでメールしてください：<a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "通常、数営業日以内に返信いたします。",
+    "restore": "購入を復元するには？",
+    "answer": "保護者用メニューで確認を済ませ、フルアクセスの画面を開きます。購入時と同じApple Accountで「購入を復元」をタップします。"
+  },
+  "ko": {
+    "title": "Doveli 지원",
+    "sub_title": "문제가 있나요? 먼저 아래를 확인하시고, 아니면 바로 메일을 보내주세요.",
+    "contact_title": "그래도 해결되지 않나요?",
+    "contact_text": "아래 주소로 메일을 보내주세요: <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "보통 영업일 기준 며칠 안에 답변드립니다.",
+    "restore": "구매를 복원하려면 어떻게 하나요?",
+    "answer": "보호자 메뉴에서 인증을 마치고 전체 이용 화면을 여세요. 구매할 때 사용한 Apple 계정으로 ‘구매 복원’을 누르세요."
+  },
+  "ar": {
+    "title": "دعم Doveli",
+    "sub_title": "تواجه مشكلة؟ اطّلع أولًا على ما يلي، أو راسلنا مباشرة.",
+    "contact_title": "ما زالت المشكلة قائمة؟",
+    "contact_text": "راسلنا على <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "نرد عادة خلال بضعة أيام عمل.",
+    "restore": "كيف أستعيد عملية الشراء؟",
+    "answer": "افتح قسم الوالدين وأكمل التحقق، ثم افتح صفحة الوصول الكامل واختر استعادة المشتريات باستخدام حساب Apple الذي تم الشراء به."
+  },
+  "de": {
+    "title": "Doveli Support",
+    "sub_title": "Probleme? Sieh zuerst unten nach – oder schreib uns direkt.",
+    "contact_title": "Immer noch nicht gelöst?",
+    "contact_text": "Schreib uns an <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Wir antworten meist innerhalb weniger Werktage.",
+    "restore": "Wie stelle ich einen Kauf wieder her?",
+    "answer": "Öffne den Elternbereich, bestätige die Abfrage und öffne den Vollzugriff. Wähle „Käufe wiederherstellen“ mit dem Apple Account des ursprünglichen Kaufs."
+  },
+  "es": {
+    "title": "Soporte de Doveli",
+    "sub_title": "¿Tienes un problema? Mira abajo primero, o escríbenos directamente.",
+    "contact_title": "¿Sigues atascado?",
+    "contact_text": "Escríbenos a <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Solemos responder en unos pocos días laborables.",
+    "restore": "¿Cómo restauro mi compra?",
+    "answer": "Entra en la zona para padres, completa la verificación y abre el acceso completo. Pulsa Restaurar compras con la cuenta de Apple que usaste para comprar."
+  },
+  "fr": {
+    "title": "Assistance Doveli",
+    "sub_title": "Un problème ? Regardez d'abord ci-dessous, ou écrivez-nous directement.",
+    "contact_title": "Toujours bloqué ?",
+    "contact_text": "Écrivez-nous à <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Nous répondons généralement en quelques jours ouvrés.",
+    "restore": "Comment restaurer mon achat ?",
+    "answer": "Dans l’espace parents, passez la vérification et ouvrez l’accès complet. Touchez Restaurer les achats avec le compte Apple utilisé lors de l’achat."
+  },
+  "it": {
+    "title": "Supporto Doveli",
+    "sub_title": "Hai un problema? Guarda prima qui sotto, oppure scrivici direttamente.",
+    "contact_title": "Ancora bloccato?",
+    "contact_text": "Scrivici a <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Di solito rispondiamo entro pochi giorni lavorativi.",
+    "restore": "Come ripristino il mio acquisto?",
+    "answer": "Entra nell’area genitori, supera la verifica e apri la schermata di accesso completo. Tocca Ripristina acquisti con lo stesso Apple Account usato per l’acquisto."
+  },
+  "pt": {
+    "title": "Suporte do Doveli",
+    "sub_title": "Com problemas? Veja abaixo primeiro, ou escreva-nos diretamente.",
+    "contact_title": "Continua sem solução?",
+    "contact_text": "Escreva-nos para <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Costumamos responder em poucos dias úteis.",
+    "restore": "Como restaurar minha compra?",
+    "answer": "Entre na área dos pais, conclua a verificação e abra o acesso completo. Toque em Restaurar compras com a mesma Conta Apple usada na compra."
+  },
+  "ru": {
+    "title": "Поддержка Doveli",
+    "sub_title": "Возникла проблема? Сначала посмотрите ниже или сразу напишите нам.",
+    "contact_title": "Всё ещё не решено?",
+    "contact_text": "Напишите нам: <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Обычно отвечаем в течение нескольких рабочих дней.",
+    "restore": "Как восстановить покупку?",
+    "answer": "Пройдите проверку в разделе для родителей и откройте экран полного доступа. Нажмите «Восстановить покупки», используя тот же Аккаунт Apple, что и при покупке."
+  },
+  "id": {
+    "title": "Dukungan Doveli",
+    "sub_title": "Ada masalah? Lihat dulu di bawah, atau langsung kirim email ke kami.",
+    "contact_title": "Masih belum selesai?",
+    "contact_text": "Kirim email ke <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Kami biasanya membalas dalam beberapa hari kerja.",
+    "restore": "Bagaimana cara memulihkan pembelian?",
+    "answer": "Buka area orang tua, selesaikan verifikasi, lalu buka akses penuh. Ketuk Pulihkan Pembelian dengan Akun Apple yang digunakan saat membeli."
+  },
+  "tr": {
+    "title": "Doveli Destek",
+    "sub_title": "Sorun mu yaşıyorsunuz? Önce aşağıya bakın ya da doğrudan bize yazın.",
+    "contact_title": "Hâlâ çözülmedi mi?",
+    "contact_text": "Bize yazın: <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Genellikle birkaç iş günü içinde yanıt veririz.",
+    "restore": "Satın alımımı nasıl geri yüklerim?",
+    "answer": "Ebeveyn bölümünde doğrulamayı tamamlayıp tam erişim ekranını açın. Satın alırken kullandığınız Apple Hesabı ile Satın Alımları Geri Yükle’ye dokunun."
+  },
+  "th": {
+    "title": "ฝ่ายสนับสนุน Doveli",
+    "sub_title": "มีปัญหาใช่ไหม? ลองดูด้านล่างก่อน หรือส่งอีเมลถึงเราโดยตรง",
+    "contact_title": "ยังไม่หาย?",
+    "contact_text": "ส่งอีเมลถึงเราที่ <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "เรามักตอบกลับภายในไม่กี่วันทำการ",
+    "restore": "จะกู้คืนการซื้อได้อย่างไร",
+    "answer": "เข้าพื้นที่ผู้ปกครอง ยืนยันตัวตน แล้วเปิดหน้าสิทธิ์เข้าถึงทั้งหมด แตะกู้คืนการซื้อโดยใช้บัญชี Apple เดิมที่ใช้ซื้อ"
+  },
+  "vi": {
+    "title": "Hỗ trợ Doveli",
+    "sub_title": "Gặp vấn đề? Hãy xem bên dưới trước, hoặc gửi email trực tiếp cho chúng tôi.",
+    "contact_title": "Vẫn chưa giải quyết được?",
+    "contact_text": "Gửi email cho chúng tôi tại <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Chúng tôi thường trả lời trong vài ngày làm việc.",
+    "restore": "Làm sao để khôi phục giao dịch mua?",
+    "answer": "Vào khu vực phụ huynh, hoàn tất xác minh và mở màn hình toàn quyền truy cập. Chọn Khôi phục giao dịch mua bằng Tài khoản Apple đã dùng để mua."
+  }
+}

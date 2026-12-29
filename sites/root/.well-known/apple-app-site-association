@@ -30,6 +30,16 @@
             "/": "/picwell/inapp"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "3MF99LAN4K.com.eliobiz.doveli"
+        ],
+        "components": [
+          {
+            "/": "/doveli/inapp"
+          }
+        ]
       }
     ]
   }

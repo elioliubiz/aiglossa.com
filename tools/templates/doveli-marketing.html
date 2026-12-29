@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{dir}}" data-default-lang="{{default}}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title><meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">{{alternates}}
+<meta property="og:type" content="website"><meta property="og:site_name" content="Doveli">
+<meta property="og:title" content="{{title}}"><meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}"><meta property="og:locale" content="{{og_locale}}">
+<meta property="og:image" content="{{site_base}}/assets/doveli/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Doveli">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{title}}"><meta name="twitter:description" content="{{description}}"><meta name="twitter:image" content="{{site_base}}/assets/doveli/og.jpg"><meta name="twitter:image:alt" content="Doveli">
+<meta name="theme-color" content="#fff9ef" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#162622" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" sizes="64x64" href="{{prefix}}assets/doveli/favicon.png?v={{asset_v}}">
+<link rel="apple-touch-icon" href="{{prefix}}assets/doveli/apple-touch-icon.png?v={{asset_v}}">
+<link rel="stylesheet" href="{{prefix}}assets/doveli/site.css?v={{asset_v}}">
+{{jsonld}}
+</head>
+<body>
+<header class="topbar"><a class="brand" href="{{brand_href}}">AIGLOSSA</a><a href="support.html">{{support_label}}</a></header>
+<main class="wrap">
+<section class="hero">
+ <div class="name"><img src="../assets/doveli/icon.png" width="52" height="52" alt="">Doveli</div>
+ <h1>{{h1}}</h1><p>{{lede}}</p><div class="platform">iPhone · iPad {{store}}</div>
+ <img class="story" src="../assets/doveli/story.jpg" width="1920" height="823" alt="" fetchpriority="high">
+</section>
+<div class="gallery">
+ <section><img src="../assets/doveli/guide.jpg" alt="{{guide_title}}" width="900" height="1200" loading="lazy">
+ <h2>{{guide_title}}</h2><p>{{guide_body}}</p></section>
+ <section><img src="../assets/doveli/color.jpg" alt="{{color_title}}" width="900" height="1200" loading="lazy">
+ <h2>{{color_title}}</h2><p>{{color_body}}</p></section>
+ <section><img src="../assets/doveli/sand.jpg" alt="{{sand_title}}" width="900" height="1200" loading="lazy">
+ <h2>{{sand_title}}</h2><p>{{sand_body}}</p></section>
+</div>
+<section class="end"><img src="../assets/doveli/done.jpg" loading="lazy" width="900" height="1200" alt="">
+ <div><h2>{{save}}</h2><p>{{buy}}</p>{{store}}</div></section>
+</main>
+<footer class="wrap"><div class="footer-main"><span>{{copyright}}</span><nav><a href="support.html">{{support_label}}</a><a href="{{legal_privacy_href}}">{{legal_privacy}}</a><a href="{{legal_terms_href}}">{{legal_terms}}</a></nav></div>{{native_switcher}}</footer>
+</body></html>

@@ -132,7 +132,7 @@ GSC 侧：**结构变更本身不需要任何操作**。Google 会按固定节�
 
 | 域名 | 归属 | 这个仓库能不能动 |
 |---|---|---|
-| `aiglossa.com`、`scholan.aiglossa.com`、`tools.aiglossa.com` | 本仓库 `main`，Vercel 部署 | ✅ |
+| `aiglossa.com`、`scholan.aiglossa.com`、`coeia.aiglossa.com`、`doveli.aiglossa.com`、`tools.aiglossa.com` | 本仓库 `main`，Vercel 部署 | ✅ |
 | `staging.aiglossa.com`、`tools.staging.aiglossa.com` | 本仓库 `dev`，Vercel Preview 部署 | ✅ |
 | `dev.staging.aiglossa.com`、`api.aiglossa.com` | **后端仓库**（FastAPI）在服务器上自建 | ❌ |
 
