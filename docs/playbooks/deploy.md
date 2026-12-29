@@ -103,3 +103,7 @@ curl -s -o /dev/null -w "%{http_code}\n" https://skin.aiglossa.com/zh-Hans/skin/
 ## 官方创作示例（2026-11-05）
 
 音乐/图片共用版本化资源入口 `https://assets.aiglossa.com/showcase/20261105-v1/`，服务器仅公开 `/opt/glossa-shared/public/showcase/`。Nginx 指定 JSON/JPEG/FLAC 类型、CORS 和 Range。清单保存作品参数与歌词数据，媒体不提交静态站仓库。新版本先上传并核对资源，再更新前端 URL；旧版媒体须等生产与 staging 都没有引用后再删除，防止旧部署播放失败。不要公开 shared 根目录。
+
+## Doveli
+
+仅配置生产域名 doveli.aiglossa.com。在 dev 本地构建并验证 sites/doveli/，不增加测试子域名。根路径根据浏览器语言跳转，英语兜底。Apple 后台的营销和支持地址分别为 /{lang}/、/{lang}/support.html，隐私政策与条款沿用主站。发布前检查 [SEO 上架开关](seo.md#doveli)。

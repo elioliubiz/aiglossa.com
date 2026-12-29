@@ -4,13 +4,14 @@
 
 ## 这是什么
 
-多站点静态站生成器。一个仓库生成 6 个站点、16 种语言，提交生成产物到 Git，由 Vercel 直接托管，不在 Vercel 上运行构建脚本。
+多站点静态站生成器。一个仓库生成 7 个站点、16 种语言，提交生成产物到 Git，由 Vercel 直接托管，不在 Vercel 上运行构建脚本。
 
 ```text
 root      aiglossa.com                 品牌 / 登录 / 账户 / 定价 / 法律
 tools     tools.aiglossa.com           音乐、图片、指南、法律
 scholan   scholan.aiglossa.com         Scholan 营销 / 支持
 coeia     coeia.aiglossa.com           Coeia 营销 / 支持
+doveli    doveli.aiglossa.com          Doveli 营销 / 支持（仅生产域名）
 food      food.aiglossa.com            食品标签分析
 skin      skin.aiglossa.com            护肤成分分析
 ```

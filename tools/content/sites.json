@@ -65,5 +65,14 @@
       "coeia-marketing",
       "coeia-support"
     ]
+  },
+  "doveli": {
+    "host": "doveli.aiglossa.com",
+    "legal": false,
+    "launched": false,
+    "pages": [
+      "doveli-marketing",
+      "doveli-support"
+    ]
   }
 }
