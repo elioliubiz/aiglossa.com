@@ -79,7 +79,9 @@
       "sec7_li5": "تغييرات في طرق الاتصال الخاصة بنا للتعامل مع قضايا أمان المعلومات الشخصية.",
       "sec8_title": "٨. اتصل بنا",
       "sec8_desc": "إذا كان لديك أي أسئلة أو تعليقات أو اقتراحات بخصوص سياسة الخصوصية هذه، أو إذا كنت تعتقد أن معلوماتك الشخصية قد تمت معالجتها بشكل غير لائق، يرجى الاتصال بنا عبر الطريقة التالية:",
-      "footer": "&copy; ٢٠٢٦. جميع الحقوق محفوظة."
+      "footer": "&copy; ٢٠٢٦. جميع الحقوق محفوظة.",
+      "picwell_data": "بعد الموافقة على إشعار الذكاء الاصطناعي يرسل Picwell عبر خوادمنا النص والصور والرسومات المختارة اللازمة للإنشاء إلى Google Gemini. نحفظ المدخلات والنتائج في حسابك للمزامنة وإعادة الاستخدام وسجلات الشراء لإدارة الرصيد ورموز الجهاز للإشعارات الاختيارية. تساعد بيانات التشخيص في حل المشكلات. لا نستخدم هذه البيانات لتدريب النماذج أو التتبع الإعلاني. يمكنك تعطيل الإشعارات في إعدادات النظام. بعد مهلة استرداد الحساب نحدد موعد حذف الأعمال والملفات المرتبطة بها مع مراعاة متطلبات القانون.",
+      "delete_label": "دليل حذف الحساب"
     },
     "de": {
       "page_title": "Datenschutzerklärung",
@@ -160,7 +162,9 @@
       "sec7_li5": "Änderungen unserer Kontaktmethoden für Angelegenheiten der Sicherheit personenbezogener Daten.",
       "sec8_title": "8. Kontaktieren Sie uns",
       "sec8_desc": "Wenn Sie Fragen, Anmerkungen oder Vorschläge zu dieser Datenschutzerklärung haben, oder wenn Sie der Meinung sind, dass Ihre persönlichen Daten nicht ordnungsgemäß behandelt werden, kontaktieren Sie uns bitte über die folgende Methode:",
-      "footer": "&copy; 2026. Alle Rechte vorbehalten."
+      "footer": "&copy; 2026. Alle Rechte vorbehalten.",
+      "picwell_data": "Nach Zustimmung zum KI-Hinweis übermittelt Picwell den benötigten Text und ausgewählte Fotos oder Skizzen über unsere Server an Google Gemini. Eingaben und Ergebnisse werden zur Synchronisierung und Wiederverwendung im Konto gespeichert. Käufe dienen der Münzverwaltung, Gerätetoken optionalen Mitteilungen und Diagnosedaten der Fehlerbehebung. Keine Nutzung für Modelltraining oder Werbetracking. Mitteilungen lassen sich in den Systemeinstellungen deaktivieren. Nach der Widerrufsfrist bei Kontolöschung veranlassen wir die Löschung der Werke und Dateien, soweit keine gesetzlichen Aufbewahrungspflichten bestehen.",
+      "delete_label": "Anleitung zur Kontolöschung"
     },
     "en": {
       "page_title": "Privacy Policy",
@@ -241,7 +245,9 @@
       "sec7_li5": "Changes in our contact methods for handling personal information security matters.",
       "sec8_title": "8. Contact Us",
       "sec8_desc": "If you have any questions, comments, or suggestions regarding this Privacy Policy, or if you believe your personal information has been improperly handled, please contact us through the following method:",
-      "footer": "&copy; 2026. All Rights Reserved."
+      "footer": "&copy; 2026. All Rights Reserved.",
+      "picwell_data": "After you accept the AI notice, Picwell sends the text, selected photos and sketches needed for your request to Google Gemini via our servers. We store inputs and results with your account for syncing and reuse, purchase records for coin balances, and device tokens for optional notifications. Diagnostics help resolve errors. We do not use these data for model training or ad tracking. You can turn off notifications in system settings. After the account deletion grace period, we schedule deletion of your works and related files, subject to legal retention requirements.",
+      "delete_label": "Account Deletion Guide"
     },
     "es": {
       "page_title": "Política de Privacidad",
@@ -322,7 +328,9 @@
       "sec7_li5": "Cambios en nuestros métodos de contacto para manejar asuntos de seguridad de información personal.",
       "sec8_title": "8. Contáctenos",
       "sec8_desc": "Si tiene alguna pregunta, comentario o sugerencia sobre esta Política de Privacidad, o si cree que su información personal ha sido manejada incorrectamente, comuníquese con nosotros a través del siguiente método:",
-      "footer": "&copy; 2026. Todos los derechos reservados."
+      "footer": "&copy; 2026. Todos los derechos reservados.",
+      "picwell_data": "Al aceptar el aviso de IA, Picwell envía a Google Gemini por nuestros servidores el texto y las fotos o bocetos elegidos necesarios para generar la imagen. Guardamos entradas y resultados en la cuenta para sincronizarlos y reutilizarlos, compras para gestionar monedas y tokens del dispositivo para avisos opcionales. Los diagnósticos permiten resolver errores. No usamos estos datos para entrenar modelos ni rastrear publicidad. Puedes desactivar avisos en los ajustes del sistema. Tras el plazo de recuperación de la cuenta, programamos el borrado de obras y archivos salvo obligación legal.",
+      "delete_label": "Guía de Eliminación de Cuenta"
     },
     "fr": {
       "page_title": "Politique de Confidentialité",
@@ -403,7 +411,9 @@
       "sec7_li5": "Des changements dans nos coordonnées pour les questions de sécurité des données personnelles.",
       "sec8_title": "8. Contactez-nous",
       "sec8_desc": "Si vous avez des questions, commentaires ou suggestions concernant cette Politique de Confidentialité, ou si vous estimez que vos données personnelles ont été traitées de manière inappropriée, veuillez nous contacter via la méthode suivante :",
-      "footer": "&copy; 2026. Tous droits réservés."
+      "footer": "&copy; 2026. Tous droits réservés.",
+      "picwell_data": "Après votre accord concernant l’IA, Picwell transmet à Google Gemini via nos serveurs le texte et les photos ou croquis choisis nécessaires à la génération. Les entrées et résultats sont liés au compte pour la synchronisation et la réutilisation. Les achats servent au solde de pièces, les jetons d’appareil aux notifications facultatives et les diagnostics au dépannage. Aucune utilisation pour entraîner des modèles ou suivre la publicité. Vous pouvez désactiver les notifications dans les réglages système. Après le délai de rétractation de la suppression du compte, nous planifions la suppression des œuvres et fichiers associés, sous réserve des obligations légales.",
+      "delete_label": "Guide de suppression de compte"
     },
     "id": {
       "page_title": "Kebijakan Privasi",
@@ -484,7 +494,9 @@
       "sec7_li5": "Perubahan dalam metode kontak kami untuk menangani masalah keamanan informasi pribadi.",
       "sec8_title": "8. Hubungi Kami",
       "sec8_desc": "Jika Anda memiliki pertanyaan, komentar, atau saran tentang Kebijakan Privasi ini, atau jika Anda yakin informasi pribadi Anda telah diproses secara tidak tepat, silakan hubungi kami melalui metode berikut:",
-      "footer": "&copy; 2026. Seluruh hak cipta dilindungi."
+      "footer": "&copy; 2026. Seluruh hak cipta dilindungi.",
+      "picwell_data": "Setelah Anda menyetujui pemberitahuan AI, Picwell mengirim teks serta foto atau sketsa pilihan yang diperlukan melalui server kami ke Google Gemini. Masukan dan hasil disimpan di akun untuk sinkronisasi dan penggunaan ulang, riwayat pembelian untuk saldo, serta token perangkat untuk notifikasi opsional. Diagnostik membantu mengatasi masalah. Data tidak digunakan untuk pelatihan model atau pelacakan iklan. Notifikasi dapat dimatikan di pengaturan sistem. Setelah masa pemulihan akun berakhir, kami menjadwalkan penghapusan karya dan file terkait kecuali jika hukum mewajibkan penyimpanan.",
+      "delete_label": "Panduan Penghapusan Akun"
     },
     "it": {
       "page_title": "Informativa sulla Privacy",
@@ -565,7 +577,9 @@
       "sec7_li5": "Modifiche ai nostri metodi di contatto per le questioni relative alla sicurezza dei dati personali.",
       "sec8_title": "8. Contattaci",
       "sec8_desc": "Se hai domande, commenti o suggerimenti su questa Informativa sulla Privacy, o se ritieni che i tuoi dati personali siano stati trattati in modo inappropriato, contattaci tramite il seguente metodo:",
-      "footer": "&copy; 2026. Tutti i diritti riservati."
+      "footer": "&copy; 2026. Tutti i diritti riservati.",
+      "picwell_data": "Dopo il consenso all’avviso IA, Picwell invia a Google Gemini tramite i nostri server il testo e le foto o gli schizzi scelti necessari alla generazione. Salviamo dati in ingresso e risultati nell’account per sincronizzarli e riutilizzarli, acquisti per il saldo e token del dispositivo per notifiche facoltative. I dati diagnostici aiutano a risolvere errori. Nessun uso per addestrare modelli o tracciare pubblicità. Puoi disattivare le notifiche nelle impostazioni di sistema. Dopo il periodo di recupero dell’account, programmiamo la cancellazione di opere e file, salvo obblighi di legge.",
+      "delete_label": "Guida alla cancellazione dell'account"
     },
     "ja": {
       "page_title": "プライバシーポリシー",
@@ -646,7 +660,9 @@
       "sec7_li5": "個人情報セキュリティに関する連絡方法の変更。",
       "sec8_title": "8. お問い合わせ",
       "sec8_desc": "本プライバシーポリシーに関するご質問、ご意見、ご提案がございましたら、またはお客様の個人情報が不適切に取り扱われていると思われる場合は、以下の方法でご連絡ください：",
-      "footer": "&copy; 2026. All Rights Reserved."
+      "footer": "&copy; 2026. All Rights Reserved.",
+      "picwell_data": "AI に関する説明に同意すると、Picwell は生成に必要な文章、選択した写真やスケッチを当社サーバー経由で Google Gemini に送信します。同期と再利用のため入力と結果をアカウントに保存し、購入履歴はコイン管理、端末トークンは任意の通知、診断情報は不具合調査に使用します。モデルの学習や広告追跡には使用しません。通知は端末の設定で無効にできます。退会の猶予期間後、法定保存分を除き、作品と関連ファイルの削除を手配します。",
+      "delete_label": "アカウント削除ガイド"
     },
     "ko": {
       "page_title": "개인정보처리방침",
@@ -727,7 +743,9 @@
       "sec7_li5": "개인정보 보안 업무 담당 연락처의 변경.",
       "sec8_title": "8. 문의하기",
       "sec8_desc": "본 개인정보처리방침에 관한 질문, 의견, 제안이 있으시거나, 귀하의 개인정보가 부적절하게 처리되고 있다고 생각되시면, 다음 방법으로 연락해 주시기 바랍니다:",
-      "footer": "&copy; 2026. All Rights Reserved."
+      "footer": "&copy; 2026. All Rights Reserved.",
+      "picwell_data": "AI 처리 안내에 동의하면 Picwell은 생성에 필요한 글, 선택한 사진과 스케치를 서버를 통해 Google Gemini에 전송합니다. 동기화와 재사용을 위해 입력 자료와 결과를 계정에 저장하며 구매 내역은 코인 관리에, 기기 토큰은 선택 알림에, 진단 정보는 오류 해결에 사용합니다. 모델 학습이나 광고 추적에는 사용하지 않습니다. 기기 설정에서 알림을 끌 수 있습니다. 계정 삭제 유예 기간이 끝나면 법적 보관 의무가 있는 자료를 제외하고 작품과 관련 파일을 삭제하도록 처리합니다.",
+      "delete_label": "계정 삭제 가이드"
     },
     "pt": {
       "page_title": "Política de Privacidade",
@@ -808,7 +826,9 @@
       "sec7_li5": "Alterações nos nossos contactos para questões de segurança de dados pessoais.",
       "sec8_title": "8. Fale Conosco",
       "sec8_desc": "Se tiver dúvidas, comentários ou sugestões sobre esta Política de Privacidade, ou se acreditar que os seus dados pessoais foram tratados de forma inadequada, contacte-nos através do seguinte método:",
-      "footer": "&copy; 2026. Todos os direitos reservados."
+      "footer": "&copy; 2026. Todos os direitos reservados.",
+      "picwell_data": "Com seu consentimento no aviso de IA, o Picwell envia ao Google Gemini pelos nossos servidores o texto e as fotos ou esboços selecionados necessários à geração. Guardamos entradas e resultados na conta para sincronização e reutilização, compras para o saldo e tokens do dispositivo para notificações opcionais. Diagnósticos ajudam a corrigir erros. Não usamos esses dados para treinar modelos ou rastrear anúncios. Desative notificações nos ajustes do sistema. Após o prazo de recuperação da conta, programamos a exclusão das obras e arquivos, ressalvadas as obrigações legais.",
+      "delete_label": "Guia de Exclusão de Conta"
     },
     "ru": {
       "page_title": "Политика конфиденциальности",
@@ -889,7 +909,9 @@
       "sec7_li5": "Изменения в наших контактных методах для решения вопросов безопасности личной информации.",
       "sec8_title": "8. Свяжитесь с нами",
       "sec8_desc": "Если у вас есть вопросы, комментарии или предложения по настоящей Политике конфиденциальности, или если вы считаете, что ваша личная информация была обработана ненадлежащим образом, свяжитесь с нами через следующий способ:",
-      "footer": "&copy; 2026. Все права защищены."
+      "footer": "&copy; 2026. Все права защищены.",
+      "picwell_data": "После согласия с уведомлением об ИИ Picwell передаёт через наши серверы в Google Gemini нужные для генерации текст, выбранные фото и эскизы. Ввод и результаты хранятся в аккаунте для синхронизации и повторного использования, покупки — для учёта монет, токены устройства — для необязательных уведомлений. Диагностика помогает исправлять ошибки. Данные не используются для обучения моделей и рекламного отслеживания. Уведомления отключаются в настройках системы. По истечении срока восстановления аккаунта мы планируем удаление работ и файлов, кроме требуемых законом данных.",
+      "delete_label": "Руководство по удалению учетной записи"
     },
     "th": {
       "page_title": "นโยบายความเป็นส่วนตัว",
@@ -970,7 +992,9 @@
       "sec7_li5": "การเปลี่ยนแปลงในวิธีการติดต่อของเราในการจัดการเรื่องความปลอดภัยของข้อมูลส่วนบุคคล",
       "sec8_title": "๘. ติดต่อเรา",
       "sec8_desc": "หากคุณมีข้อสงสัย ข้อคิดเห็น หรือข้อเสนอแนะเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ หรือหากคุณเชื่อว่าข้อมูลส่วนบุคคลของคุณถูกจัดการอย่างไม่เหมาะสม โปรดติดต่อเราผ่านวิธีการดังต่อไปนี้:",
-      "footer": "&copy; ๒๐๒๖. สงวนลิขสิทธิ์"
+      "footer": "&copy; ๒๐๒๖. สงวนลิขสิทธิ์",
+      "picwell_data": "เมื่อยอมรับคำชี้แจง AI แล้ว Picwell จะส่งข้อความ รูปถ่ายและภาพร่างที่เลือกซึ่งจำเป็นต่อการสร้างภาพผ่านเซิร์ฟเวอร์ของเราไปยัง Google Gemini เราบันทึกข้อมูลที่ป้อนและผลลัพธ์ในบัญชีเพื่อซิงค์และใช้ซ้ำ เก็บประวัติการซื้อเพื่อจัดการเหรียญ โทเคนอุปกรณ์เพื่อส่งการแจ้งเตือนตามที่เลือก และข้อมูลวินิจฉัยเพื่อแก้ข้อผิดพลาด ไม่ใช้ข้อมูลเพื่อฝึกโมเดลหรือติดตามโฆษณา ปิดการแจ้งเตือนได้ในการตั้งค่าระบบ เมื่อพ้นระยะกู้คืนบัญชี เราจะกำหนดการลบผลงานและไฟล์ที่เกี่ยวข้อง ยกเว้นข้อมูลที่กฎหมายกำหนดให้เก็บไว้",
+      "delete_label": "คู่มือการลบบัญชี"
     },
     "tr": {
       "page_title": "Gizlilik Politikası",
@@ -1051,7 +1075,9 @@
       "sec7_li5": "Kişisel bilgi güvenliği konularını ele almak için iletişim yöntemlerimizdeki değişiklikler.",
       "sec8_title": "8. Bizimle İletişime Geçin",
       "sec8_desc": "Bu Gizlilik Politikası hakkında sorularınız, yorumlarınız veya önerileriniz varsa veya kişisel bilgilerinizin uygunsuz şekilde işlendiğini düşünüyorsanız, lütfen aşağıdaki yöntemle bizimle iletişime geçin:",
-      "footer": "&copy; 2026. Tüm hakları saklıdır."
+      "footer": "&copy; 2026. Tüm hakları saklıdır.",
+      "picwell_data": "Yapay zekâ bildirimini onayladığınızda Picwell, gerekli metni ve seçilen fotoğraf veya eskizleri sunucularımız aracılığıyla Google Gemini’ye iletir. Girdileri ve sonuçları eşitleme ve yeniden kullanım için hesapta, satın alma kayıtlarını bakiye için, cihaz belirteçlerini isteğe bağlı bildirimler için saklarız. Tanılama verileri hataları çözmeye yardımcı olur. Veriler model eğitimi veya reklam takibinde kullanılmaz. Bildirimleri sistem ayarlarından kapatabilirsiniz. Hesap kurtarma süresi sonunda yasal zorunluluklar dışında eserlerin ve dosyaların silinmesini planlarız.",
+      "delete_label": "Hesap Silme Kılavuzu"
     },
     "vi": {
       "page_title": "Chính sách Quyền riêng tư",
@@ -1132,7 +1158,9 @@
       "sec7_li5": "Những thay đổi trong phương thức liên hệ của chúng tôi để xử lý các vấn đề bảo mật thông tin cá nhân.",
       "sec8_title": "8. Liên hệ với chúng tôi",
       "sec8_desc": "Nếu bạn có bất kỳ câu hỏi, nhận xét hoặc đề xuất nào về Chính sách Quyền riêng tư này, hoặc nếu bạn tin rằng thông tin cá nhân của mình đã bị xử lý không đúng cách, vui lòng liên hệ với chúng tôi qua phương thức sau:",
-      "footer": "&copy; 2026. Đã đăng ký bản quyền."
+      "footer": "&copy; 2026. Đã đăng ký bản quyền.",
+      "picwell_data": "Sau khi bạn đồng ý với thông báo AI, Picwell gửi văn bản và ảnh hoặc bản phác thảo đã chọn cần cho việc tạo ảnh qua máy chủ của chúng tôi đến Google Gemini. Dữ liệu đầu vào và kết quả được lưu theo tài khoản để đồng bộ và dùng lại, lịch sử mua để quản lý xu và mã thiết bị để gửi thông báo tùy chọn. Dữ liệu chẩn đoán giúp xử lý lỗi. Chúng tôi không dùng dữ liệu này để huấn luyện mô hình hay theo dõi quảng cáo. Bạn có thể tắt thông báo trong cài đặt hệ thống. Hết thời hạn khôi phục tài khoản, chúng tôi lên lịch xóa tác phẩm và tệp liên quan, trừ khi pháp luật yêu cầu lưu giữ.",
+      "delete_label": "Hướng dẫn xóa tài khoản"
     },
     "zh-Hans": {
       "page_title": "隐私协议",
@@ -1213,7 +1241,9 @@
       "sec7_li5": "我们负责处理个人信息安全的联络方式发生变化。",
       "sec8_title": "八、联系我们",
       "sec8_desc": "如您对本隐私协议有任何疑问、意见或建议，或您发现您的个人信息可能被不当处理，欢迎通过以下方式与我们联系：",
-      "footer": "&copy; 2026. All Rights Reserved."
+      "footer": "&copy; 2026. All Rights Reserved.",
+      "picwell_data": "首次生成前，Picwell 会请你确认 AI 处理说明。确认后，我们通过服务器将本次生成所需的文字、选定照片及草图发送给 Google Gemini。输入素材和结果关联账号保存，用于同步与再创作；购买记录用于管理金币，设备令牌用于可选通知，诊断信息用于排查故障。我们不将这些数据用于模型训练或广告追踪。你可在系统设置中关闭通知。账号注销冷静期结束后，我们安排清理作品及相关文件，依法须保留的数据除外。",
+      "delete_label": "账号注销说明"
     },
     "zh-Hant": {
       "page_title": "隱私協議",
@@ -1294,7 +1324,9 @@
       "sec7_li5": "我們負責處理個人信息安全的聯絡方式發生變化。",
       "sec8_title": "八、聯繫我們",
       "sec8_desc": "如您對本隱私協議有任何疑問、意見或建議，或您發現您的個人信息可能被不當處理，歡迎通過以下方式與我們聯繫：",
-      "footer": "&copy; 2026. All Rights Reserved."
+      "footer": "&copy; 2026. All Rights Reserved.",
+      "picwell_data": "首次生成前，Picwell 會請你確認 AI 處理說明。確認後，我們透過伺服器將生成所需的文字、選取的相片及草圖傳送給 Google Gemini。輸入素材與結果會連結帳號儲存，用於同步及再次創作；購買紀錄用於管理金幣，裝置權杖用於選用通知，診斷資訊用於排除故障。我們不將這些資料用於模型訓練或廣告追蹤。可在系統設定關閉通知。帳號刪除緩衝期結束後，我們會安排清除作品及相關檔案，依法須保留的資料除外。",
+      "delete_label": "帳號註銷說明"
     }
   },
   "term": {

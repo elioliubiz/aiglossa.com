@@ -74,5 +74,14 @@
       "doveli-marketing",
       "doveli-support"
     ]
+  },
+  "picwell": {
+    "host": "picwell.aiglossa.com",
+    "legal": false,
+    "launched": false,
+    "pages": [
+      "picwell-marketing",
+      "picwell-support"
+    ]
   }
 }

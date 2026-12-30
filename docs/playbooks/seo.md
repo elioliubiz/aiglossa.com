@@ -176,3 +176,7 @@ https://<host>/ko/
 上架前保持 tools/content/sites.json 的 doveli.launched 为 false。页面可访问，允许爬虫读取 noindex，站点地图不列出网址，隐藏下载入口。不要提交 GSC、IndexNow 或其他搜索引擎。
 
 确认 App Store 已开放下载后改为 true，执行构建及校验。发布后确认下载链接使用注册表中的应用 ID 6850960492，站点地图有 16 种语言共 32 个网址，页面已移除 noindex，再按本手册提交。
+
+## Picwell
+
+上架前保持 tools/content/sites.json 的 picwell.launched 为 false，产品与支持页可访问、noindex、无下载按钮且站点地图为空。确认商店可下载后再切换为 true，构建并验证 32 个语言页面、下载链接和站点地图。
