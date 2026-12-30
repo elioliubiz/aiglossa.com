@@ -1,0 +1,178 @@
+{
+  "en": {
+    "title": "Picwell Support",
+    "sub_title": "Having trouble? Check below first, or just email us.",
+    "contact_title": "Still stuck?",
+    "contact_text": "Email us at <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "We usually reply within a few business days.",
+    "restore": "Text to image",
+    "answer": "If a result is missing, check Generation tasks in Works before trying again. For a missing top-up, check that you signed in to the same account. Email us the purchase date and order ID, never your password.",
+    "deletion": "Account Deletion Guide",
+    "processing": "After you accept the AI notice, Picwell sends the text, selected photos and sketches needed for your request to Google Gemini via our servers. We store inputs and results with your account for syncing and reuse, purchase records for coin balances, and device tokens for optional notifications. Diagnostics help resolve errors. We do not use these data for model training or ad tracking. You can turn off notifications in system settings. After the account deletion grace period, we schedule deletion of your works and related files, subject to legal retention requirements."
+  },
+  "zh-Hans": {
+    "title": "Picwell 支持",
+    "sub_title": "遇到问题？先看下面，或者直接写信给我们。",
+    "contact_title": "还是没解决？",
+    "contact_text": "写信给我们：<a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "我们通常会在几个工作日内回复。",
+    "restore": "文字生图",
+    "answer": "找不到图片时，先到「作品」查看生成任务，避免重复提交。充值未到账时，请确认登录的是原账号，再将购买日期和订单号发给我们。请勿发送密码。",
+    "deletion": "账号注销说明",
+    "processing": "首次生成前，Picwell 会请你确认 AI 处理说明。确认后，我们通过服务器将本次生成所需的文字、选定照片及草图发送给 Google Gemini。输入素材和结果关联账号保存，用于同步与再创作；购买记录用于管理金币，设备令牌用于可选通知，诊断信息用于排查故障。我们不将这些数据用于模型训练或广告追踪。你可在系统设置中关闭通知。账号注销冷静期结束后，我们安排清理作品及相关文件，依法须保留的数据除外。"
+  },
+  "zh-Hant": {
+    "title": "Picwell 支援",
+    "sub_title": "遇到問題？先看下面，或直接寫信給我們。",
+    "contact_title": "還是沒解決？",
+    "contact_text": "寫信給我們：<a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "我們通常會在幾個工作日內回覆。",
+    "restore": "文字生圖",
+    "answer": "找不到圖片時，請先到「作品」查看生成任務，避免重複送出。儲值未入帳時，請確認登入原帳號，再將購買日期和訂單編號寄給我們。請勿提供密碼。",
+    "deletion": "帳號註銷說明",
+    "processing": "首次生成前，Picwell 會請你確認 AI 處理說明。確認後，我們透過伺服器將生成所需的文字、選取的相片及草圖傳送給 Google Gemini。輸入素材與結果會連結帳號儲存，用於同步及再次創作；購買紀錄用於管理金幣，裝置權杖用於選用通知，診斷資訊用於排除故障。我們不將這些資料用於模型訓練或廣告追蹤。可在系統設定關閉通知。帳號刪除緩衝期結束後，我們會安排清除作品及相關檔案，依法須保留的資料除外。"
+  },
+  "ja": {
+    "title": "Picwell サポート",
+    "sub_title": "お困りですか？まず以下をご確認ください。直接メールでも構いません。",
+    "contact_title": "解決しませんか？",
+    "contact_text": "こちらまでメールしてください：<a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "通常、数営業日以内に返信いたします。",
+    "restore": "文章から画像へ",
+    "answer": "画像が見つからない場合は、再試行前に作品一覧で生成タスクを確認してください。コインが反映されない場合は同じアカウントか確認し、購入日と注文番号をお知らせください。パスワードは送らないでください。",
+    "deletion": "アカウント削除ガイド",
+    "processing": "AI に関する説明に同意すると、Picwell は生成に必要な文章、選択した写真やスケッチを当社サーバー経由で Google Gemini に送信します。同期と再利用のため入力と結果をアカウントに保存し、購入履歴はコイン管理、端末トークンは任意の通知、診断情報は不具合調査に使用します。モデルの学習や広告追跡には使用しません。通知は端末の設定で無効にできます。退会の猶予期間後、法定保存分を除き、作品と関連ファイルの削除を手配します。"
+  },
+  "ko": {
+    "title": "Picwell 지원",
+    "sub_title": "문제가 있나요? 먼저 아래를 확인하시고, 아니면 바로 메일을 보내주세요.",
+    "contact_title": "그래도 해결되지 않나요?",
+    "contact_text": "아래 주소로 메일을 보내주세요: <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "보통 영업일 기준 며칠 안에 답변드립니다.",
+    "restore": "글로 그리기",
+    "answer": "결과가 보이지 않으면 다시 시도하기 전에 작품에서 생성 작업을 확인하세요. 충전이 반영되지 않으면 같은 계정인지 확인하고 구매일과 주문 번호를 보내 주세요. 비밀번호는 보내지 마세요.",
+    "deletion": "계정 삭제 가이드",
+    "processing": "AI 처리 안내에 동의하면 Picwell은 생성에 필요한 글, 선택한 사진과 스케치를 서버를 통해 Google Gemini에 전송합니다. 동기화와 재사용을 위해 입력 자료와 결과를 계정에 저장하며 구매 내역은 코인 관리에, 기기 토큰은 선택 알림에, 진단 정보는 오류 해결에 사용합니다. 모델 학습이나 광고 추적에는 사용하지 않습니다. 기기 설정에서 알림을 끌 수 있습니다. 계정 삭제 유예 기간이 끝나면 법적 보관 의무가 있는 자료를 제외하고 작품과 관련 파일을 삭제하도록 처리합니다."
+  },
+  "de": {
+    "title": "Picwell Support",
+    "sub_title": "Probleme? Sieh zuerst unten nach – oder schreib uns direkt.",
+    "contact_title": "Immer noch nicht gelöst?",
+    "contact_text": "Schreib uns an <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Wir antworten meist innerhalb weniger Werktage.",
+    "restore": "Text zu Bild",
+    "answer": "Prüfe bei fehlenden Bildern zuerst die laufenden Aufträge unter Werke. Fehlen Münzen, prüfe das Konto und sende uns Kaufdatum und Bestellnummer, niemals dein Passwort.",
+    "deletion": "Anleitung zur Kontolöschung",
+    "processing": "Nach Zustimmung zum KI-Hinweis übermittelt Picwell den benötigten Text und ausgewählte Fotos oder Skizzen über unsere Server an Google Gemini. Eingaben und Ergebnisse werden zur Synchronisierung und Wiederverwendung im Konto gespeichert. Käufe dienen der Münzverwaltung, Gerätetoken optionalen Mitteilungen und Diagnosedaten der Fehlerbehebung. Keine Nutzung für Modelltraining oder Werbetracking. Mitteilungen lassen sich in den Systemeinstellungen deaktivieren. Nach der Widerrufsfrist bei Kontolöschung veranlassen wir die Löschung der Werke und Dateien, soweit keine gesetzlichen Aufbewahrungspflichten bestehen."
+  },
+  "fr": {
+    "title": "Assistance Picwell",
+    "sub_title": "Un problème ? Regardez d'abord ci-dessous, ou écrivez-nous directement.",
+    "contact_title": "Toujours bloqué ?",
+    "contact_text": "Écrivez-nous à <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Nous répondons généralement en quelques jours ouvrés.",
+    "restore": "Du texte à l’image",
+    "answer": "Si une image manque, vérifiez les tâches en cours dans vos créations avant de réessayer. Si le solde est incorrect, vérifiez le compte et envoyez la date et le numéro de commande, jamais le mot de passe.",
+    "deletion": "Guide de suppression de compte",
+    "processing": "Après votre accord concernant l’IA, Picwell transmet à Google Gemini via nos serveurs le texte et les photos ou croquis choisis nécessaires à la génération. Les entrées et résultats sont liés au compte pour la synchronisation et la réutilisation. Les achats servent au solde de pièces, les jetons d’appareil aux notifications facultatives et les diagnostics au dépannage. Aucune utilisation pour entraîner des modèles ou suivre la publicité. Vous pouvez désactiver les notifications dans les réglages système. Après le délai de rétractation de la suppression du compte, nous planifions la suppression des œuvres et fichiers associés, sous réserve des obligations légales."
+  },
+  "es": {
+    "title": "Soporte de Picwell",
+    "sub_title": "¿Tienes un problema? Mira abajo primero, o escríbenos directamente.",
+    "contact_title": "¿Sigues atascado?",
+    "contact_text": "Escríbenos a <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Solemos responder en unos pocos días laborables.",
+    "restore": "De texto a imagen",
+    "answer": "Si falta una imagen, revisa las tareas de generación en tus obras antes de reintentar. Si faltan monedas, verifica la cuenta y envíanos la fecha y el número de pedido. Nunca envíes la contraseña.",
+    "deletion": "Guía de Eliminación de Cuenta",
+    "processing": "Al aceptar el aviso de IA, Picwell envía a Google Gemini por nuestros servidores el texto y las fotos o bocetos elegidos necesarios para generar la imagen. Guardamos entradas y resultados en la cuenta para sincronizarlos y reutilizarlos, compras para gestionar monedas y tokens del dispositivo para avisos opcionales. Los diagnósticos permiten resolver errores. No usamos estos datos para entrenar modelos ni rastrear publicidad. Puedes desactivar avisos en los ajustes del sistema. Tras el plazo de recuperación de la cuenta, programamos el borrado de obras y archivos salvo obligación legal."
+  },
+  "it": {
+    "title": "Supporto Picwell",
+    "sub_title": "Hai un problema? Guarda prima qui sotto, oppure scrivici direttamente.",
+    "contact_title": "Ancora bloccato?",
+    "contact_text": "Scrivici a <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Di solito rispondiamo entro pochi giorni lavorativi.",
+    "restore": "Dal testo all’immagine",
+    "answer": "Se manca un’immagine, controlla le attività nelle tue opere prima di riprovare. Se mancano monete, verifica l’account e inviaci data e numero dell’ordine. Non inviare la password.",
+    "deletion": "Guida alla cancellazione dell'account",
+    "processing": "Dopo il consenso all’avviso IA, Picwell invia a Google Gemini tramite i nostri server il testo e le foto o gli schizzi scelti necessari alla generazione. Salviamo dati in ingresso e risultati nell’account per sincronizzarli e riutilizzarli, acquisti per il saldo e token del dispositivo per notifiche facoltative. I dati diagnostici aiutano a risolvere errori. Nessun uso per addestrare modelli o tracciare pubblicità. Puoi disattivare le notifiche nelle impostazioni di sistema. Dopo il periodo di recupero dell’account, programmiamo la cancellazione di opere e file, salvo obblighi di legge."
+  },
+  "pt": {
+    "title": "Suporte do Picwell",
+    "sub_title": "Com problemas? Veja abaixo primeiro, ou escreva-nos diretamente.",
+    "contact_title": "Continua sem solução?",
+    "contact_text": "Escreva-nos para <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Costumamos responder em poucos dias úteis.",
+    "restore": "Do texto à imagem",
+    "answer": "Se a imagem não aparecer, veja as tarefas nas suas criações antes de tentar de novo. Se faltarem moedas, confirme a conta e envie a data e o número do pedido. Nunca envie sua senha.",
+    "deletion": "Guia de Exclusão de Conta",
+    "processing": "Com seu consentimento no aviso de IA, o Picwell envia ao Google Gemini pelos nossos servidores o texto e as fotos ou esboços selecionados necessários à geração. Guardamos entradas e resultados na conta para sincronização e reutilização, compras para o saldo e tokens do dispositivo para notificações opcionais. Diagnósticos ajudam a corrigir erros. Não usamos esses dados para treinar modelos ou rastrear anúncios. Desative notificações nos ajustes do sistema. Após o prazo de recuperação da conta, programamos a exclusão das obras e arquivos, ressalvadas as obrigações legais."
+  },
+  "ru": {
+    "title": "Поддержка Picwell",
+    "sub_title": "Возникла проблема? Сначала посмотрите ниже или сразу напишите нам.",
+    "contact_title": "Всё ещё не решено?",
+    "contact_text": "Напишите нам: <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Обычно отвечаем в течение нескольких рабочих дней.",
+    "restore": "Из текста в картинку",
+    "answer": "Если нет изображения, проверьте задачи в разделе работ перед повтором. Если нет монет, проверьте аккаунт и пришлите дату покупки и номер заказа. Не отправляйте пароль.",
+    "deletion": "Руководство по удалению учетной записи",
+    "processing": "После согласия с уведомлением об ИИ Picwell передаёт через наши серверы в Google Gemini нужные для генерации текст, выбранные фото и эскизы. Ввод и результаты хранятся в аккаунте для синхронизации и повторного использования, покупки — для учёта монет, токены устройства — для необязательных уведомлений. Диагностика помогает исправлять ошибки. Данные не используются для обучения моделей и рекламного отслеживания. Уведомления отключаются в настройках системы. По истечении срока восстановления аккаунта мы планируем удаление работ и файлов, кроме требуемых законом данных."
+  },
+  "ar": {
+    "title": "دعم Picwell",
+    "sub_title": "تواجه مشكلة؟ اطّلع أولًا على ما يلي، أو راسلنا مباشرة.",
+    "contact_title": "ما زالت المشكلة قائمة؟",
+    "contact_text": "راسلنا على <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "نرد عادة خلال بضعة أيام عمل.",
+    "restore": "من النص إلى الصورة",
+    "answer": "إذا لم تظهر الصورة فتحقق من مهام الإنشاء في أعمالك قبل إعادة المحاولة. إذا لم يظهر الرصيد فتأكد من الحساب وأرسل تاريخ الشراء ورقم الطلب. لا ترسل كلمة المرور.",
+    "deletion": "دليل حذف الحساب",
+    "processing": "بعد الموافقة على إشعار الذكاء الاصطناعي يرسل Picwell عبر خوادمنا النص والصور والرسومات المختارة اللازمة للإنشاء إلى Google Gemini. نحفظ المدخلات والنتائج في حسابك للمزامنة وإعادة الاستخدام وسجلات الشراء لإدارة الرصيد ورموز الجهاز للإشعارات الاختيارية. تساعد بيانات التشخيص في حل المشكلات. لا نستخدم هذه البيانات لتدريب النماذج أو التتبع الإعلاني. يمكنك تعطيل الإشعارات في إعدادات النظام. بعد مهلة استرداد الحساب نحدد موعد حذف الأعمال والملفات المرتبطة بها مع مراعاة متطلبات القانون."
+  },
+  "id": {
+    "title": "Dukungan Picwell",
+    "sub_title": "Ada masalah? Lihat dulu di bawah, atau langsung kirim email ke kami.",
+    "contact_title": "Masih belum selesai?",
+    "contact_text": "Kirim email ke <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Kami biasanya membalas dalam beberapa hari kerja.",
+    "restore": "Teks jadi gambar",
+    "answer": "Jika gambar belum muncul, periksa tugas di daftar karya sebelum mencoba lagi. Jika koin belum masuk, periksa akun lalu kirim tanggal dan nomor pesanan. Jangan kirim kata sandi.",
+    "deletion": "Panduan Penghapusan Akun",
+    "processing": "Setelah Anda menyetujui pemberitahuan AI, Picwell mengirim teks serta foto atau sketsa pilihan yang diperlukan melalui server kami ke Google Gemini. Masukan dan hasil disimpan di akun untuk sinkronisasi dan penggunaan ulang, riwayat pembelian untuk saldo, serta token perangkat untuk notifikasi opsional. Diagnostik membantu mengatasi masalah. Data tidak digunakan untuk pelatihan model atau pelacakan iklan. Notifikasi dapat dimatikan di pengaturan sistem. Setelah masa pemulihan akun berakhir, kami menjadwalkan penghapusan karya dan file terkait kecuali jika hukum mewajibkan penyimpanan."
+  },
+  "th": {
+    "title": "ฝ่ายสนับสนุน Picwell",
+    "sub_title": "มีปัญหาใช่ไหม? ลองดูด้านล่างก่อน หรือส่งอีเมลถึงเราโดยตรง",
+    "contact_title": "ยังไม่หาย?",
+    "contact_text": "ส่งอีเมลถึงเราที่ <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "เรามักตอบกลับภายในไม่กี่วันทำการ",
+    "restore": "จากข้อความสู่ภาพ",
+    "answer": "หากไม่พบภาพ ให้ตรวจสอบงานที่กำลังสร้างในผลงานก่อนลองอีกครั้ง หากไม่ได้รับเหรียญ ให้ตรวจสอบบัญชีแล้วส่งวันที่ซื้อและหมายเลขคำสั่งซื้อ ห้ามส่งรหัสผ่าน",
+    "deletion": "คู่มือการลบบัญชี",
+    "processing": "เมื่อยอมรับคำชี้แจง AI แล้ว Picwell จะส่งข้อความ รูปถ่ายและภาพร่างที่เลือกซึ่งจำเป็นต่อการสร้างภาพผ่านเซิร์ฟเวอร์ของเราไปยัง Google Gemini เราบันทึกข้อมูลที่ป้อนและผลลัพธ์ในบัญชีเพื่อซิงค์และใช้ซ้ำ เก็บประวัติการซื้อเพื่อจัดการเหรียญ โทเคนอุปกรณ์เพื่อส่งการแจ้งเตือนตามที่เลือก และข้อมูลวินิจฉัยเพื่อแก้ข้อผิดพลาด ไม่ใช้ข้อมูลเพื่อฝึกโมเดลหรือติดตามโฆษณา ปิดการแจ้งเตือนได้ในการตั้งค่าระบบ เมื่อพ้นระยะกู้คืนบัญชี เราจะกำหนดการลบผลงานและไฟล์ที่เกี่ยวข้อง ยกเว้นข้อมูลที่กฎหมายกำหนดให้เก็บไว้"
+  },
+  "tr": {
+    "title": "Picwell Destek",
+    "sub_title": "Sorun mu yaşıyorsunuz? Önce aşağıya bakın ya da doğrudan bize yazın.",
+    "contact_title": "Hâlâ çözülmedi mi?",
+    "contact_text": "Bize yazın: <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Genellikle birkaç iş günü içinde yanıt veririz.",
+    "restore": "Metinden görsele",
+    "answer": "Görsel eksikse tekrar denemeden önce çalışmalarındaki görevleri kontrol et. Jeton eksikse hesabını kontrol edip satın alma tarihini ve sipariş numaranı gönder. Şifreni gönderme.",
+    "deletion": "Hesap Silme Kılavuzu",
+    "processing": "Yapay zekâ bildirimini onayladığınızda Picwell, gerekli metni ve seçilen fotoğraf veya eskizleri sunucularımız aracılığıyla Google Gemini’ye iletir. Girdileri ve sonuçları eşitleme ve yeniden kullanım için hesapta, satın alma kayıtlarını bakiye için, cihaz belirteçlerini isteğe bağlı bildirimler için saklarız. Tanılama verileri hataları çözmeye yardımcı olur. Veriler model eğitimi veya reklam takibinde kullanılmaz. Bildirimleri sistem ayarlarından kapatabilirsiniz. Hesap kurtarma süresi sonunda yasal zorunluluklar dışında eserlerin ve dosyaların silinmesini planlarız."
+  },
+  "vi": {
+    "title": "Hỗ trợ Picwell",
+    "sub_title": "Gặp vấn đề? Hãy xem bên dưới trước, hoặc gửi email trực tiếp cho chúng tôi.",
+    "contact_title": "Vẫn chưa giải quyết được?",
+    "contact_text": "Gửi email cho chúng tôi tại <a href=\"mailto:support@aiglossa.com\">support@aiglossa.com</a>",
+    "contact_note": "Chúng tôi thường trả lời trong vài ngày làm việc.",
+    "restore": "Từ mô tả đến ảnh",
+    "answer": "Nếu chưa thấy ảnh, hãy xem tác vụ tạo ảnh trong phần tác phẩm trước khi thử lại. Nếu thiếu xu, hãy kiểm tra tài khoản và gửi ngày mua cùng mã đơn hàng. Không gửi mật khẩu.",
+    "deletion": "Hướng dẫn xóa tài khoản",
+    "processing": "Sau khi bạn đồng ý với thông báo AI, Picwell gửi văn bản và ảnh hoặc bản phác thảo đã chọn cần cho việc tạo ảnh qua máy chủ của chúng tôi đến Google Gemini. Dữ liệu đầu vào và kết quả được lưu theo tài khoản để đồng bộ và dùng lại, lịch sử mua để quản lý xu và mã thiết bị để gửi thông báo tùy chọn. Dữ liệu chẩn đoán giúp xử lý lỗi. Chúng tôi không dùng dữ liệu này để huấn luyện mô hình hay theo dõi quảng cáo. Bạn có thể tắt thông báo trong cài đặt hệ thống. Hết thời hạn khôi phục tài khoản, chúng tôi lên lịch xóa tác phẩm và tệp liên quan, trừ khi pháp luật yêu cầu lưu giữ."
+  }
+}

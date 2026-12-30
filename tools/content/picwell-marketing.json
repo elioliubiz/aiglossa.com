@@ -1,0 +1,370 @@
+{
+  "en": {
+    "title": "Picwell · AI Image Generator & Editor",
+    "h1": "AI Image Generator & Editor",
+    "lede": "Start with a sketch, a photo or a few words. Turn a pet into a felt portrait or build a floating city above the clouds.",
+    "description": "Start with a sketch, a photo or a few words. Turn a pet into a felt portrait or build a floating city above the clouds.",
+    "features": [
+      {
+        "title": "Photo effects",
+        "body": "Turn a photo into a felt portrait."
+      },
+      {
+        "title": "AI photo tools",
+        "body": "Remove objects, recolor and expand."
+      },
+      {
+        "title": "Sketch to art",
+        "body": "Shape a scene with a few lines."
+      }
+    ],
+    "buy": "Sign in to generate images and sync your work. Cloud generation uses coins. Check the cost before you start and top up from Me with an in-app purchase.",
+    "save": "Find your finished images in Works. Open one to save it, share it or use it as the starting point for another version.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "zh-Hans": {
+    "title": "Picwell · 照片修图、草图绘画与海报设计",
+    "h1": "照片修图、草图绘画与海报设计",
+    "lede": "从一张照片、几笔草图或一段文字开始。给宠物做一幅羊毛毡肖像，或在云海上建起一座浮空城。",
+    "description": "从一张照片、几笔草图或一段文字开始。给宠物做一幅羊毛毡肖像，或在云海上建起一座浮空城。",
+    "features": [
+      {
+        "title": "照片变身",
+        "body": "把喜欢的照片变成羊毛毡肖像。"
+      },
+      {
+        "title": "AI 修图工具",
+        "body": "消除杂物、更换颜色，或扩展画面。"
+      },
+      {
+        "title": "草图成画",
+        "body": "用简单几笔，勾勒画面布局。"
+      }
+    ],
+    "buy": "生成图片和同步作品需要登录。云端生成消耗金币，提交前可查看费用，在「我的」中可通过 App 内购买充值。",
+    "save": "在「作品」中查看成品，保存到相册、分享给朋友，或以它为起点再创作。",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "zh-Hant": {
+    "title": "Picwell · AI 圖像生成與相片編輯",
+    "h1": "AI 圖像生成與相片編輯",
+    "lede": "從一張相片、幾筆草圖或一段文字開始。為寵物製作羊毛氈肖像，或在雲海上建一座浮空城。",
+    "description": "從一張相片、幾筆草圖或一段文字開始。為寵物製作羊毛氈肖像，或在雲海上建一座浮空城。",
+    "features": [
+      {
+        "title": "相片變身",
+        "body": "把喜愛的相片變成羊毛氈肖像。"
+      },
+      {
+        "title": "AI 修圖工具",
+        "body": "移除雜物、更換顏色或延伸畫面。"
+      },
+      {
+        "title": "草圖成畫",
+        "body": "簡單幾筆，勾勒畫面配置。"
+      }
+    ],
+    "buy": "生成圖片與同步作品需要登入。雲端生成會消耗金幣，送出前可查看費用，並可在個人頁面透過 App 內購買儲值。",
+    "save": "在「作品」裡查看成品，儲存到相簿、分享給朋友，或以此為起點再次創作。",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "ja": {
+    "title": "Picwell · AI画像生成・写真編集",
+    "h1": "AI画像生成・写真編集",
+    "lede": "写真、ラフスケッチ、短い文章から始めましょう。ペットを羊毛フェルト風にしたり、雲の上に浮かぶ街を描いたりできます。",
+    "description": "写真、ラフスケッチ、短い文章から始めましょう。ペットを羊毛フェルト風にしたり、雲の上に浮かぶ街を描いたりできます。",
+    "features": [
+      {
+        "title": "写真にひと工夫",
+        "body": "お気に入りの写真を羊毛フェルト風に。"
+      },
+      {
+        "title": "AI 写真編集",
+        "body": "不要な物の削除、色の変更、画像の拡張。"
+      },
+      {
+        "title": "スケッチから絵へ",
+        "body": "シンプルな線で構図を決めよう。"
+      }
+    ],
+    "buy": "画像生成と作品の同期にはログインが必要です。クラウド生成にはコインを使います。送信前に必要枚数を確認でき、マイページからアプリ内課金で追加できます。",
+    "save": "作品一覧から画像を開き、保存や共有をしたり、新しい作品のベースにしたりできます。",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "ko": {
+    "title": "Picwell · AI 이미지 생성 및 사진 편집",
+    "h1": "AI 이미지 생성 및 사진 편집",
+    "lede": "사진이나 스케치, 짧은 글로 시작하세요. 반려동물을 양모 펠트 인형으로 표현하거나 구름 위에 떠 있는 도시를 그려 보세요.",
+    "description": "사진이나 스케치, 짧은 글로 시작하세요. 반려동물을 양모 펠트 인형으로 표현하거나 구름 위에 떠 있는 도시를 그려 보세요.",
+    "features": [
+      {
+        "title": "사진 효과",
+        "body": "사진을 양모 펠트 초상화로 바꿔 보세요."
+      },
+      {
+        "title": "AI 사진 편집",
+        "body": "물체를 지우고 색을 바꾸고 화면을 넓혀 보세요."
+      },
+      {
+        "title": "스케치로 그리기",
+        "body": "간단한 선으로 구도를 잡아 보세요."
+      }
+    ],
+    "buy": "이미지 생성과 작품 동기화에는 로그인이 필요합니다. 클라우드 생성에는 코인이 사용됩니다. 요청 전 비용을 확인하고 내 페이지에서 앱 내 구입으로 충전하세요.",
+    "save": "작품 목록에서 결과를 열어 저장하거나 공유하고 새 버전을 만들어 보세요.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "de": {
+    "title": "Picwell · KI-Bilder und Fotobearbeitung",
+    "h1": "KI-Bilder und Fotobearbeitung",
+    "lede": "Starte mit einem Foto, einer Skizze oder wenigen Worten. Gestalte ein Filzporträt deines Haustiers oder eine Stadt über den Wolken.",
+    "description": "Starte mit einem Foto, einer Skizze oder wenigen Worten. Gestalte ein Filzporträt deines Haustiers oder eine Stadt über den Wolken.",
+    "features": [
+      {
+        "title": "Fotoeffekte",
+        "body": "Verwandle ein Foto in ein Filzporträt."
+      },
+      {
+        "title": "KI-Fotowerkzeuge",
+        "body": "Entferne Objekte, ändere Farben und erweitere Bilder."
+      },
+      {
+        "title": "Von der Skizze zum Bild",
+        "body": "Bestimme den Bildaufbau mit wenigen Linien."
+      }
+    ],
+    "buy": "Für Bilderstellung und Synchronisierung ist eine Anmeldung nötig. Die Erstellung in der Cloud kostet Münzen. Prüfe den Preis vorab und kaufe bei Bedarf Münzen per In-App-Kauf im Profil.",
+    "save": "Öffne ein fertiges Bild in deinen Werken. Speichere es, teile es oder erstelle eine neue Variante.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "fr": {
+    "title": "Picwell · Création et retouche photo IA",
+    "h1": "Création et retouche photo IA",
+    "lede": "Partez d’une photo, d’un croquis ou de quelques mots. Créez un portrait en feutre de votre animal ou une ville au-dessus des nuages.",
+    "description": "Partez d’une photo, d’un croquis ou de quelques mots. Créez un portrait en feutre de votre animal ou une ville au-dessus des nuages.",
+    "features": [
+      {
+        "title": "Effets photo",
+        "body": "Créez un portrait en feutre à partir d’une photo."
+      },
+      {
+        "title": "Outils photo IA",
+        "body": "Effacez, recolorez et agrandissez le cadre."
+      },
+      {
+        "title": "Du croquis à l’image",
+        "body": "Composez une scène en quelques traits."
+      }
+    ],
+    "buy": "Connectez-vous pour générer et synchroniser vos images. La génération en ligne utilise des pièces. Vérifiez le coût avant de lancer la création et achetez des pièces depuis votre profil via un achat intégré.",
+    "save": "Ouvrez une création pour l’enregistrer, la partager ou en faire une nouvelle version.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "es": {
+    "title": "Picwell · Generador y editor de fotos IA",
+    "h1": "Generador y editor de fotos IA",
+    "lede": "Empieza con una foto, un boceto o unas palabras. Crea un retrato de fieltro de tu mascota o una ciudad sobre las nubes.",
+    "description": "Empieza con una foto, un boceto o unas palabras. Crea un retrato de fieltro de tu mascota o una ciudad sobre las nubes.",
+    "features": [
+      {
+        "title": "Efectos de foto",
+        "body": "Convierte una foto en un retrato de fieltro."
+      },
+      {
+        "title": "Edición con IA",
+        "body": "Borra objetos, cambia colores y amplía la imagen."
+      },
+      {
+        "title": "De boceto a imagen",
+        "body": "Define la escena con unas pocas líneas."
+      }
+    ],
+    "buy": "Inicia sesión para generar imágenes y sincronizarlas. La generación en la nube consume monedas. Consulta el coste antes de empezar y compra monedas desde tu perfil mediante compras en la app.",
+    "save": "Abre una obra para guardarla, compartirla o crear una nueva versión.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "it": {
+    "title": "Picwell · Generatore e editor foto IA",
+    "h1": "Generatore e editor foto IA",
+    "lede": "Parti da una foto, uno schizzo o poche parole. Crea un ritratto in feltro del tuo animale o una città sopra le nuvole.",
+    "description": "Parti da una foto, uno schizzo o poche parole. Crea un ritratto in feltro del tuo animale o una città sopra le nuvole.",
+    "features": [
+      {
+        "title": "Effetti foto",
+        "body": "Trasforma una foto in un ritratto di feltro."
+      },
+      {
+        "title": "Strumenti IA",
+        "body": "Rimuovi oggetti, cambia colori e amplia la scena."
+      },
+      {
+        "title": "Dallo schizzo all’arte",
+        "body": "Componi la scena con pochi tratti."
+      }
+    ],
+    "buy": "Accedi per generare e sincronizzare immagini. La generazione nel cloud consuma monete. Controlla il costo prima di iniziare e acquista monete dal profilo tramite acquisti in-app.",
+    "save": "Apri un’opera per salvarla, condividerla o crearne una nuova versione.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "pt": {
+    "title": "Picwell · Gerador e editor de imagem IA",
+    "h1": "Gerador e editor de imagem IA",
+    "lede": "Comece com uma foto, um esboço ou algumas palavras. Crie um retrato de feltro do seu pet ou uma cidade acima das nuvens.",
+    "description": "Comece com uma foto, um esboço ou algumas palavras. Crie um retrato de feltro do seu pet ou uma cidade acima das nuvens.",
+    "features": [
+      {
+        "title": "Efeitos de foto",
+        "body": "Transforme uma foto em um retrato de feltro."
+      },
+      {
+        "title": "Edição com IA",
+        "body": "Remova objetos, mude cores e amplie a cena."
+      },
+      {
+        "title": "Do esboço à arte",
+        "body": "Componha a cena com poucos traços."
+      }
+    ],
+    "buy": "Entre na conta para gerar imagens e sincronizar suas criações. A geração na nuvem usa moedas. Confira o custo antes de começar e compre moedas no perfil por meio de compras no app.",
+    "save": "Abra uma criação para salvar, compartilhar ou fazer uma nova versão.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "ru": {
+    "title": "Picwell · ИИ для создания и правки фото",
+    "h1": "ИИ для создания и правки фото",
+    "lede": "Начните с фотографии, наброска или пары слов. Создайте портрет питомца из войлока или город над облаками.",
+    "description": "Начните с фотографии, наброска или пары слов. Создайте портрет питомца из войлока или город над облаками.",
+    "features": [
+      {
+        "title": "Фотоэффекты",
+        "body": "Создайте портрет из войлока по фотографии."
+      },
+      {
+        "title": "ИИ для фото",
+        "body": "Убирайте объекты, меняйте цвет и расширяйте кадр."
+      },
+      {
+        "title": "От наброска к картине",
+        "body": "Задайте композицию несколькими линиями."
+      }
+    ],
+    "buy": "Войдите в аккаунт для генерации и синхронизации. Облачная генерация расходует монеты. Проверьте стоимость заранее. Монеты можно купить в профиле через встроенные покупки.",
+    "save": "Откройте готовую работу, чтобы сохранить её, поделиться ею или создать новый вариант.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "ar": {
+    "title": "Picwell · إنشاء الصور وتحريرها بالذكاء",
+    "h1": "إنشاء الصور وتحريرها بالذكاء",
+    "lede": "ابدأ بصورة أو رسم أو بضع كلمات. ارسم حيوانك الأليف باللباد أو اصنع مدينة فوق السحاب.",
+    "description": "ابدأ بصورة أو رسم أو بضع كلمات. ارسم حيوانك الأليف باللباد أو اصنع مدينة فوق السحاب.",
+    "features": [
+      {
+        "title": "تأثيرات الصور",
+        "body": "حوّل صورتك إلى لوحة من اللباد."
+      },
+      {
+        "title": "أدوات الذكاء الاصطناعي",
+        "body": "أزل العناصر وغيّر الألوان ووسّع الإطار."
+      },
+      {
+        "title": "من الرسم إلى لوحة",
+        "body": "حدّد ملامح المشهد ببضعة خطوط."
+      }
+    ],
+    "buy": "سجّل الدخول لإنشاء الصور ومزامنتها. يستهلك الإنشاء السحابي عملات. تحقّق من التكلفة قبل البدء واشترِ العملات من ملفك الشخصي عبر الشراء داخل التطبيق.",
+    "save": "افتح عملك لحفظه أو مشاركته أو إنشاء نسخة جديدة منه.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "id": {
+    "title": "Picwell · Buat dan edit gambar AI",
+    "h1": "Buat dan edit gambar AI",
+    "lede": "Mulai dengan foto, sketsa, atau beberapa kata. Buat potret hewan kesayangan dari kain flanel atau kota di atas awan.",
+    "description": "Mulai dengan foto, sketsa, atau beberapa kata. Buat potret hewan kesayangan dari kain flanel atau kota di atas awan.",
+    "features": [
+      {
+        "title": "Efek foto",
+        "body": "Ubah foto menjadi potret kain flanel."
+      },
+      {
+        "title": "Alat foto AI",
+        "body": "Hapus objek, ubah warna, dan perluas gambar."
+      },
+      {
+        "title": "Sketsa jadi karya",
+        "body": "Atur komposisi dengan beberapa garis."
+      }
+    ],
+    "buy": "Masuk untuk membuat gambar dan menyinkronkan karya. Pembuatan di cloud memakai koin. Periksa biaya sebelum mulai dan beli koin dari profil melalui pembelian dalam aplikasi.",
+    "save": "Buka karya untuk menyimpan, membagikan, atau membuat versi baru.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "th": {
+    "title": "Picwell · สร้างและแก้ไขภาพด้วย AI",
+    "h1": "สร้างและแก้ไขภาพด้วย AI",
+    "lede": "เริ่มด้วยรูปถ่าย ภาพร่าง หรือคำสั้น ๆ สร้างภาพสัตว์เลี้ยงจากผ้าสักหลาดหรือเมืองลอยฟ้าเหนือเมฆ",
+    "description": "เริ่มด้วยรูปถ่าย ภาพร่าง หรือคำสั้น ๆ สร้างภาพสัตว์เลี้ยงจากผ้าสักหลาดหรือเมืองลอยฟ้าเหนือเมฆ",
+    "features": [
+      {
+        "title": "เอฟเฟกต์ภาพถ่าย",
+        "body": "เปลี่ยนภาพถ่ายเป็นภาพเหมือนจากผ้าสักหลาด"
+      },
+      {
+        "title": "เครื่องมือ AI",
+        "body": "ลบวัตถุ เปลี่ยนสี และขยายภาพ"
+      },
+      {
+        "title": "จากภาพร่างสู่งานศิลป์",
+        "body": "วางองค์ประกอบด้วยเส้นเพียงไม่กี่เส้น"
+      }
+    ],
+    "buy": "ลงชื่อเข้าใช้เพื่อสร้างและซิงค์ภาพ การสร้างบนคลาวด์ใช้เหรียญ ตรวจสอบค่าใช้จ่ายก่อนเริ่มและซื้อเหรียญจากโปรไฟล์ผ่านการซื้อภายในแอป",
+    "save": "เปิดผลงานเพื่อบันทึก แชร์ หรือสร้างเวอร์ชันใหม่",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "tr": {
+    "title": "Picwell · Yapay zekâ ile görsel oluştur",
+    "h1": "Yapay zekâ ile görsel oluştur",
+    "lede": "Bir fotoğraf, eskiz veya birkaç kelimeyle başla. Evcil hayvanının keçe portresini ya da bulutların üzerinde bir şehir oluştur.",
+    "description": "Bir fotoğraf, eskiz veya birkaç kelimeyle başla. Evcil hayvanının keçe portresini ya da bulutların üzerinde bir şehir oluştur.",
+    "features": [
+      {
+        "title": "Fotoğraf efektleri",
+        "body": "Fotoğrafını keçe portreye dönüştür."
+      },
+      {
+        "title": "Yapay zekâ araçları",
+        "body": "Nesneleri sil, renkleri değiştir ve kareyi genişlet."
+      },
+      {
+        "title": "Eskizden sanata",
+        "body": "Birkaç çizgiyle kompozisyonu belirle."
+      }
+    ],
+    "buy": "Görsel oluşturmak ve çalışmalarını eşitlemek için giriş yap. Bulutta üretim jeton kullanır. Başlamadan önce tutarı kontrol et ve profilinden uygulama içi satın alma ile jeton al.",
+    "save": "Çalışmanı açıp kaydet, paylaş veya yeni bir sürüm oluştur.",
+    "copyright": "© 2026 AIGLOSSA"
+  },
+  "vi": {
+    "title": "Picwell · Tạo và sửa ảnh bằng AI",
+    "h1": "Tạo và sửa ảnh bằng AI",
+    "lede": "Bắt đầu bằng ảnh, phác thảo hoặc vài từ. Tạo chân dung thú cưng bằng nỉ hoặc một thành phố trên mây.",
+    "description": "Bắt đầu bằng ảnh, phác thảo hoặc vài từ. Tạo chân dung thú cưng bằng nỉ hoặc một thành phố trên mây.",
+    "features": [
+      {
+        "title": "Hiệu ứng ảnh",
+        "body": "Biến ảnh thành chân dung bằng nỉ."
+      },
+      {
+        "title": "Công cụ ảnh AI",
+        "body": "Xóa vật thể, đổi màu và mở rộng khung hình."
+      },
+      {
+        "title": "Từ phác thảo đến tranh",
+        "body": "Định hình bố cục chỉ với vài nét vẽ."
+      }
+    ],
+    "buy": "Đăng nhập để tạo và đồng bộ ảnh. Tạo ảnh trên đám mây cần xu. Kiểm tra chi phí trước khi bắt đầu và mua xu trong ứng dụng từ trang cá nhân.",
+    "save": "Mở tác phẩm để lưu, chia sẻ hoặc tạo phiên bản mới.",
+    "copyright": "© 2026 AIGLOSSA"
+  }
+}

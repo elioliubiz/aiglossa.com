@@ -107,3 +107,7 @@ curl -s -o /dev/null -w "%{http_code}\n" https://skin.aiglossa.com/zh-Hans/skin/
 ## Doveli
 
 仅配置生产域名 doveli.aiglossa.com。在 dev 本地构建并验证 sites/doveli/，不增加测试子域名。根路径根据浏览器语言跳转，英语兜底。Apple 后台的营销和支持地址分别为 /{lang}/、/{lang}/support.html，隐私政策与条款沿用主站。发布前检查 [SEO 上架开关](seo.md#doveli)。
+
+## Picwell
+
+产品与支持页仅使用 picwell.aiglossa.com 的 /{lang}/ 和 /{lang}/support.html。dev 本地验收产品页，在 staging.aiglossa.com 验收主站共用的 protocol/privacy.html、term.html、delete-account.html。隐私政策中的 Picwell 专节在 tools/content/protocol.json 维护，修改 AI 服务商或数据用途时同步更新 16 语。发布后复查主站与产品站链接。
