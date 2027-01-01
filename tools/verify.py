@@ -44,8 +44,10 @@ PAGES: dict[str, list[tuple[str, str]]] = {
     "support": [("support.html", "support.html")],
     "doveli-marketing": [("index.html", "")],
     "picwell-marketing": [("index.html", "")],
+    "luceon-marketing": [("index.html", "")],
     "doveli-support": [("support.html", "support.html")],
     "picwell-support": [("support.html", "support.html")],
+    "luceon-support": [("support.html", "support.html")],
     "coeia-marketing": [("index.html", "")],
     "coeia-support": [("support.html", "support.html")],
     "tools": [("index.html", "")],
@@ -294,7 +296,7 @@ def main() -> int:
             problems.append(f"vercel.json 缺 {spec['host']} 的根路径 301")
 
     # A product host must negotiate languages before the global English fallback.
-    for host in ("picwell.aiglossa.com", "doveli.aiglossa.com", "coeia.aiglossa.com", "coeia.staging.aiglossa.com"):
+    for host in ("luceon.aiglossa.com", "picwell.aiglossa.com", "doveli.aiglossa.com", "coeia.aiglossa.com", "coeia.staging.aiglossa.com"):
         rules = [r for r in vercel["redirects"] if r["source"] == "/" and
                  any(h.get("type") == "host" and h.get("value") == host for h in r.get("has", []))]
         actual_order = [r["destination"] for r in rules]
@@ -316,7 +318,7 @@ def main() -> int:
     if (SITES_DIR / "doveli/sitemap.xml").read_text().count("<loc>") != (2 * len(codes) if launched else 0):
         problems.append("Doveli sitemap differs from release status")
     # Product media and legal links must be valid on every language page.
-    for product, code in ((p, c) for p in ("coeia", "doveli", "picwell") for c in codes):
+    for product, code in ((p, c) for p in ("coeia", "doveli", "picwell", "luceon") for c in codes):
         for filename in ("index.html", "support.html"):
             path = SITES_DIR / product / code / filename
             if not path.exists():
@@ -331,7 +333,7 @@ def main() -> int:
                         "twitter:card", "twitter:title", "twitter:description", "twitter:image", "twitter:image:alt"):
                 if not parsed.meta.get(key):
                     problems.append(f"{path}: missing SEO metadata {key}")
-            if product in ("picwell", "doveli") and ("noindex" in parsed.meta.get("robots", "")) == sites[product]["launched"]:
+            if product in ("luceon", "picwell", "doveli") and ("noindex" in parsed.meta.get("robots", "")) == sites[product]["launched"]:
                 problems.append(f"{path}: incorrect release indexing")
             if parsed.h1_count != 1:
                 problems.append(f"{path}: expected one main heading")

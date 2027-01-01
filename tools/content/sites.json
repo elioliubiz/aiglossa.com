@@ -83,5 +83,14 @@
       "picwell-marketing",
       "picwell-support"
     ]
+  },
+  "luceon": {
+    "host": "luceon.aiglossa.com",
+    "legal": false,
+    "launched": false,
+    "pages": [
+      "luceon-marketing",
+      "luceon-support"
+    ]
   }
 }
