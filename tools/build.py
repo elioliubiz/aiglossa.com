@@ -58,6 +58,7 @@ DOVELI_ASSETS = tuple("doveli/" + name for name in (
     "site.css", "icon.png", "favicon.png", "favicon.ico", "apple-touch-icon.png",
     "og.jpg", "story.jpg", "guide.jpg", "color.jpg", "sand.jpg", "done.jpg",
 ))
+LUCEON_ASSETS = tuple("luceon/" + n for n in ("icon.png", "favicon.png", "favicon.ico", "apple-touch-icon.png", "og.jpg", "hero.jpg", "site.css"))
 PICWELL_ASSETS = tuple("picwell/" + name for name in (
     "site.css", "icon.png", "favicon.png", "favicon.ico", "apple-touch-icon.png",
     "og.jpg", "story.jpg", "guide.jpg", "color.jpg", "sand.jpg", "done.jpg",
@@ -171,8 +172,10 @@ PAGES = {
     "support": ("support.html", "support", "support.html"),
     "doveli-marketing": ("doveli-marketing.html", "doveli-marketing", ""),
     "picwell-marketing": ("picwell-marketing.html", "picwell-marketing", ""),
+    "luceon-marketing": ("luceon-marketing.html", "luceon-marketing", ""),
     "doveli-support": ("doveli-support.html", "doveli-support", "support.html"),
     "picwell-support": ("picwell-support.html", "picwell-support", "support.html"),
+    "luceon-support": ("luceon-support.html", "luceon-support", "support.html"),
     "coeia-marketing": ("coeia-marketing.html", "coeia-marketing", ""),
     "coeia-support": ("coeia-support.html", "coeia-support", "support.html"),
     "tools": ("tools.html", "tools", ""),
@@ -432,9 +435,9 @@ def _site_urls(site: str, spec: dict) -> list[str]:
 
     urls: list[str] = []
     for page in spec["pages"]:
-        if page in ("brand", "marketing", "tools", "coeia-marketing", "doveli-marketing", "picwell-marketing"):
+        if page in ("brand", "marketing", "tools", "coeia-marketing", "doveli-marketing", "picwell-marketing", "luceon-marketing"):
             urls.append(("", None))
-        elif page in ("coeia-support", "doveli-support", "picwell-support"):
+        elif page in ("coeia-support", "doveli-support", "picwell-support", "luceon-support"):
             urls.append(("support.html", None))
         elif page == "protocol":
             for name in PROTOCOL_PAGES:
@@ -863,11 +866,12 @@ def main() -> int:
                         "current_name": esc(languages[lang]["name"]),
                     }
                 values_builder = brand_values
-            elif page in ("doveli-marketing", "doveli-support", "picwell-marketing", "picwell-support"):
+            elif page in ("luceon-marketing", "doveli-marketing", "doveli-support", "picwell-marketing", "picwell-support", "luceon-support"):
                 brand = page.split("-")[0]
                 product = json.loads((CONTENT / f"{brand}-marketing.json").read_text())
                 launched = spec["launched"]
-                app_url = json.loads((CONTENT / "app-links-registry.json").read_text())[brand]["store_url"]
+                app_url = ("https://apps.apple.com/app/id6828738972" if brand == "luceon" else
+                           json.loads((CONTENT / "app-links-registry.json").read_text())[brand]["store_url"])
 
                 def mobile_values(lang: str, base: str) -> dict[str, str]:
                     copy = product[lang]
@@ -1506,7 +1510,7 @@ def main() -> int:
                         shutil.copy2(source_asset, target_assets / name)
             else:
                 target_assets.mkdir(parents=True)
-                names = ROOT_ASSETS if site == "root" else TOOLS_ASSETS if site == "tools" else PICWELL_ASSETS if site == "picwell" else DOVELI_ASSETS if site == "doveli" else COEIA_ASSETS if site == "coeia" else SCHOLAN_ASSETS
+                names = ROOT_ASSETS if site == "root" else TOOLS_ASSETS if site == "tools" else LUCEON_ASSETS if site == "luceon" else PICWELL_ASSETS if site == "picwell" else DOVELI_ASSETS if site == "doveli" else COEIA_ASSETS if site == "coeia" else SCHOLAN_ASSETS
                 for name in names:
                     source_asset = ASSETS / name
                     if source_asset.exists():

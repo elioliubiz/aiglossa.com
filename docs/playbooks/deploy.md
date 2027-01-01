@@ -111,3 +111,7 @@ curl -s -o /dev/null -w "%{http_code}\n" https://skin.aiglossa.com/zh-Hans/skin/
 ## Picwell
 
 产品与支持页仅使用 picwell.aiglossa.com 的 /{lang}/ 和 /{lang}/support.html。dev 本地验收产品页，在 staging.aiglossa.com 验收主站共用的 protocol/privacy.html、term.html、delete-account.html。隐私政策中的 Picwell 专节在 tools/content/protocol.json 维护，修改 AI 服务商或数据用途时同步更新 16 语。发布后复查主站与产品站链接。
+
+## Luceon
+
+luceon.aiglossa.com 使用 /{lang}/ 与 /{lang}/support.html，隐私和条款链接至主站。上架后将 tools/content/sites.json 的 luceon.launched 改为 true 并重建，启用商店按钮和索引。

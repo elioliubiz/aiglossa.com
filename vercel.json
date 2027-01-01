@@ -7,11 +7,38 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "destination": "/:lang/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang/index.html",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         }
       ],
       "destination": "/:lang/",
       "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^zh-(TW|HK|MO|Hant|tw|hk|mo).*"
+        }
+      ],
+      "destination": "/zh-Hant/",
+      "permanent": false
     },
     {
       "source": "/",
@@ -27,6 +54,22 @@
         }
       ],
       "destination": "/zh-Hant/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^zh.*"
+        }
+      ],
+      "destination": "/zh-Hans/",
       "permanent": false
     },
     {
@@ -50,6 +93,22 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^ja.*"
+        }
+      ],
+      "destination": "/ja/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         },
         {
@@ -59,6 +118,22 @@
         }
       ],
       "destination": "/ja/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^ko.*"
+        }
+      ],
+      "destination": "/ko/",
       "permanent": false
     },
     {
@@ -82,6 +157,22 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^es.*"
+        }
+      ],
+      "destination": "/es/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         },
         {
@@ -91,6 +182,22 @@
         }
       ],
       "destination": "/es/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^pt.*"
+        }
+      ],
+      "destination": "/pt/",
       "permanent": false
     },
     {
@@ -114,6 +221,22 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^fr.*"
+        }
+      ],
+      "destination": "/fr/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         },
         {
@@ -123,6 +246,22 @@
         }
       ],
       "destination": "/fr/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^de.*"
+        }
+      ],
+      "destination": "/de/",
       "permanent": false
     },
     {
@@ -146,6 +285,22 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^it.*"
+        }
+      ],
+      "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         },
         {
@@ -155,6 +310,22 @@
         }
       ],
       "destination": "/it/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^ru.*"
+        }
+      ],
+      "destination": "/ru/",
       "permanent": false
     },
     {
@@ -178,6 +349,22 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^ar.*"
+        }
+      ],
+      "destination": "/ar/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         },
         {
@@ -187,6 +374,22 @@
         }
       ],
       "destination": "/ar/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^th.*"
+        }
+      ],
+      "destination": "/th/",
       "permanent": false
     },
     {
@@ -210,6 +413,22 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^vi.*"
+        }
+      ],
+      "destination": "/vi/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         },
         {
@@ -219,6 +438,22 @@
         }
       ],
       "destination": "/vi/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^id.*"
+        }
+      ],
+      "destination": "/id/",
       "permanent": false
     },
     {
@@ -242,6 +477,22 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        },
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^tr.*"
+        }
+      ],
+      "destination": "/tr/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         },
         {
@@ -252,6 +503,17 @@
       ],
       "destination": "/tr/",
       "permanent": false
+    },
+    {
+      "source": "/",
+      "destination": "/en/",
+      "permanent": false,
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ]
     },
     {
       "source": "/",
@@ -2965,10 +3227,30 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "destination": "/sites/luceon/assets/luceon/favicon.ico"
+    },
+    {
+      "source": "/favicon.ico",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         }
       ],
       "destination": "/sites/picwell/assets/picwell/favicon.ico"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "destination": "/sites/luceon/robots.txt"
     },
     {
       "source": "/robots.txt",
@@ -2985,6 +3267,16 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "destination": "/sites/luceon/sitemap.xml"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         }
       ],
@@ -2995,10 +3287,30 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "destination": "/sites/luceon/:lang/index.html"
+    },
+    {
+      "source": "/:lang/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         }
       ],
       "destination": "/sites/picwell/:lang/index.html"
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "destination": "/sites/luceon/:path*"
     },
     {
       "source": "/:path*",
@@ -3817,6 +4129,21 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept-Language"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         }
       ],
@@ -3832,6 +4159,21 @@
       "has": [
         {
           "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
           "value": "picwell.aiglossa.com"
         }
       ],
@@ -3839,6 +4181,21 @@
         {
           "key": "Content-Type",
           "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "luceon.aiglossa.com"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
         }
       ]
     },
