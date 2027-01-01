@@ -80,6 +80,7 @@
       "sec8_title": "٨. اتصل بنا",
       "sec8_desc": "إذا كان لديك أي أسئلة أو تعليقات أو اقتراحات بخصوص سياسة الخصوصية هذه، أو إذا كنت تعتقد أن معلوماتك الشخصية قد تمت معالجتها بشكل غير لائق، يرجى الاتصال بنا عبر الطريقة التالية:",
       "footer": "&copy; ٢٠٢٦. جميع الحقوق محفوظة.",
+      "luceon_data": "لا يتطلب Luceon حسابًا. تُحفظ الأعمال والمسودات محليًا. مزامنة iCloud معطّلة افتراضيًا. تنزيل الأعمال، والخطط، والصور نسخها إلى iCloud الخاص بك. يُعدّل حجم الصور على الجهاز. عند تفعيل المزامنة، تُحفظ نسخ صور الأعمال والمسودات في iCloud الخاص بك. تتضمن النسخ الاحتياطية الصور والإعدادات. تستبدل الاستعادة البيانات المحلية وتدمجها مع بيانات iCloud إذا كانت المزامنة مفعّلة.",
       "picwell_data": "بعد الموافقة على إشعار الذكاء الاصطناعي يرسل Picwell عبر خوادمنا النص والصور والرسومات المختارة اللازمة للإنشاء إلى Google Gemini. نحفظ المدخلات والنتائج في حسابك للمزامنة وإعادة الاستخدام وسجلات الشراء لإدارة الرصيد ورموز الجهاز للإشعارات الاختيارية. تساعد بيانات التشخيص في حل المشكلات. لا نستخدم هذه البيانات لتدريب النماذج أو التتبع الإعلاني. يمكنك تعطيل الإشعارات في إعدادات النظام. بعد مهلة استرداد الحساب نحدد موعد حذف الأعمال والملفات المرتبطة بها مع مراعاة متطلبات القانون.",
       "delete_label": "دليل حذف الحساب"
     },
@@ -163,6 +164,7 @@
       "sec8_title": "8. Kontaktieren Sie uns",
       "sec8_desc": "Wenn Sie Fragen, Anmerkungen oder Vorschläge zu dieser Datenschutzerklärung haben, oder wenn Sie der Meinung sind, dass Ihre persönlichen Daten nicht ordnungsgemäß behandelt werden, kontaktieren Sie uns bitte über die folgende Methode:",
       "footer": "&copy; 2026. Alle Rechte vorbehalten.",
+      "luceon_data": "Luceon erfordert kein Konto. Werke und Entwürfe werden lokal gespeichert. Die iCloud-Synchronisierung ist standardmäßig deaktiviert. Synchronisieren Sie Arbeiten, Entwürfe und ihre Fotokopien auf Ihre private iCloud. Lösungen Synchronisieren Sie auch. Fotos werden auf dem Gerät verkleinert. Bei aktivierter Synchronisierung werden Fotokopien aus Werken und Entwürfen in deinem privaten iCloud-Speicher abgelegt. Backups enthalten Fotos und Einstellungen. Die Wiederherstellung ersetzt lokale Daten und führt sie bei aktiver Synchronisierung mit iCloud zusammen.",
       "picwell_data": "Nach Zustimmung zum KI-Hinweis übermittelt Picwell den benötigten Text und ausgewählte Fotos oder Skizzen über unsere Server an Google Gemini. Eingaben und Ergebnisse werden zur Synchronisierung und Wiederverwendung im Konto gespeichert. Käufe dienen der Münzverwaltung, Gerätetoken optionalen Mitteilungen und Diagnosedaten der Fehlerbehebung. Keine Nutzung für Modelltraining oder Werbetracking. Mitteilungen lassen sich in den Systemeinstellungen deaktivieren. Nach der Widerrufsfrist bei Kontolöschung veranlassen wir die Löschung der Werke und Dateien, soweit keine gesetzlichen Aufbewahrungspflichten bestehen.",
       "delete_label": "Anleitung zur Kontolöschung"
     },
@@ -246,6 +248,7 @@
       "sec8_title": "8. Contact Us",
       "sec8_desc": "If you have any questions, comments, or suggestions regarding this Privacy Policy, or if you believe your personal information has been improperly handled, please contact us through the following method:",
       "footer": "&copy; 2026. All Rights Reserved.",
+      "luceon_data": "Luceon requires no account. Creations and drafts are saved locally. Optional iCloud sync is off by default. Sync works, drafts and their photo copies to your private iCloud. Deletions sync too. Turning this off keeps existing copies. Photos are resized locally. With sync on, copies in works and drafts are stored in private iCloud. Backups contain photos and settings. Restoring replaces local data and merges with iCloud if enabled.",
       "picwell_data": "After you accept the AI notice, Picwell sends the text, selected photos and sketches needed for your request to Google Gemini via our servers. We store inputs and results with your account for syncing and reuse, purchase records for coin balances, and device tokens for optional notifications. Diagnostics help resolve errors. We do not use these data for model training or ad tracking. You can turn off notifications in system settings. After the account deletion grace period, we schedule deletion of your works and related files, subject to legal retention requirements.",
       "delete_label": "Account Deletion Guide"
     },
@@ -329,6 +332,7 @@
       "sec8_title": "8. Contáctenos",
       "sec8_desc": "Si tiene alguna pregunta, comentario o sugerencia sobre esta Política de Privacidad, o si cree que su información personal ha sido manejada incorrectamente, comuníquese con nosotros a través del siguiente método:",
       "footer": "&copy; 2026. Todos los derechos reservados.",
+      "luceon_data": "Luceon no requiere una cuenta. Las creaciones y los borradores se guardan en el dispositivo. La sincronización con iCloud está desactivada por defecto. Síntese trabajos, diseños y copias de sus fotos a su iCloud privado.Síntese también. Las fotos se redimensionan en el dispositivo. Si activas la sincronización, las copias de las fotos de tus creaciones y borradores se guardan en tu iCloud privado. Las copias de seguridad incluyen fotos y ajustes. Al restaurar se sustituyen los datos locales y se combinan con iCloud si está activado.",
       "picwell_data": "Al aceptar el aviso de IA, Picwell envía a Google Gemini por nuestros servidores el texto y las fotos o bocetos elegidos necesarios para generar la imagen. Guardamos entradas y resultados en la cuenta para sincronizarlos y reutilizarlos, compras para gestionar monedas y tokens del dispositivo para avisos opcionales. Los diagnósticos permiten resolver errores. No usamos estos datos para entrenar modelos ni rastrear publicidad. Puedes desactivar avisos en los ajustes del sistema. Tras el plazo de recuperación de la cuenta, programamos el borrado de obras y archivos salvo obligación legal.",
       "delete_label": "Guía de Eliminación de Cuenta"
     },
@@ -412,6 +416,7 @@
       "sec8_title": "8. Contactez-nous",
       "sec8_desc": "Si vous avez des questions, commentaires ou suggestions concernant cette Politique de Confidentialité, ou si vous estimez que vos données personnelles ont été traitées de manière inappropriée, veuillez nous contacter via la méthode suivante :",
       "footer": "&copy; 2026. Tous droits réservés.",
+      "luceon_data": "Luceon ne nécessite aucun compte. Les créations et brouillons sont enregistrés sur l’appareil. La synchronisation iCloud est désactivée par défaut. Synchroniser les travaux, les dessins et leurs copies photo à votre iCloud privé. supprimer aussi. Les photos sont redimensionnées sur l’appareil. Si la synchronisation est activée, les copies des photos de vos créations et brouillons sont stockées dans votre espace iCloud privé. Les sauvegardes contiennent les photos et les réglages. La restauration remplace les données locales et les fusionne avec celles d’iCloud si la synchronisation est activée.",
       "picwell_data": "Après votre accord concernant l’IA, Picwell transmet à Google Gemini via nos serveurs le texte et les photos ou croquis choisis nécessaires à la génération. Les entrées et résultats sont liés au compte pour la synchronisation et la réutilisation. Les achats servent au solde de pièces, les jetons d’appareil aux notifications facultatives et les diagnostics au dépannage. Aucune utilisation pour entraîner des modèles ou suivre la publicité. Vous pouvez désactiver les notifications dans les réglages système. Après le délai de rétractation de la suppression du compte, nous planifions la suppression des œuvres et fichiers associés, sous réserve des obligations légales.",
       "delete_label": "Guide de suppression de compte"
     },
@@ -495,6 +500,7 @@
       "sec8_title": "8. Hubungi Kami",
       "sec8_desc": "Jika Anda memiliki pertanyaan, komentar, atau saran tentang Kebijakan Privasi ini, atau jika Anda yakin informasi pribadi Anda telah diproses secara tidak tepat, silakan hubungi kami melalui metode berikut:",
       "footer": "&copy; 2026. Seluruh hak cipta dilindungi.",
+      "luceon_data": "Luceon tidak memerlukan akun. Karya dan draf disimpan di perangkat. Sinkronisasi iCloud dinonaktifkan secara default. Sinkronkan kerja, desain dan foto mereka ke iCloud pribadi Anda. penghapusan juga. Ukuran foto disesuaikan di perangkat. Saat sinkronisasi aktif, salinan foto dalam karya dan draf disimpan di iCloud pribadi Anda. Cadangan berisi foto dan pengaturan. Pemulihan mengganti data di perangkat dan menggabungkannya dengan data iCloud jika sinkronisasi aktif.",
       "picwell_data": "Setelah Anda menyetujui pemberitahuan AI, Picwell mengirim teks serta foto atau sketsa pilihan yang diperlukan melalui server kami ke Google Gemini. Masukan dan hasil disimpan di akun untuk sinkronisasi dan penggunaan ulang, riwayat pembelian untuk saldo, serta token perangkat untuk notifikasi opsional. Diagnostik membantu mengatasi masalah. Data tidak digunakan untuk pelatihan model atau pelacakan iklan. Notifikasi dapat dimatikan di pengaturan sistem. Setelah masa pemulihan akun berakhir, kami menjadwalkan penghapusan karya dan file terkait kecuali jika hukum mewajibkan penyimpanan.",
       "delete_label": "Panduan Penghapusan Akun"
     },
@@ -578,6 +584,7 @@
       "sec8_title": "8. Contattaci",
       "sec8_desc": "Se hai domande, commenti o suggerimenti su questa Informativa sulla Privacy, o se ritieni che i tuoi dati personali siano stati trattati in modo inappropriato, contattaci tramite il seguente metodo:",
       "footer": "&copy; 2026. Tutti i diritti riservati.",
+      "luceon_data": "Luceon non richiede un account. Le creazioni e le bozze sono salvate sul dispositivo. La sincronizzazione iCloud è disattivata per impostazione predefinita. Sincronti le opere, i disegni e le loro copie fotografiche al tuo iCloud privato. Le foto vengono ridimensionate sul dispositivo. Con la sincronizzazione attiva, le copie delle foto nelle creazioni e nelle bozze sono salvate nel tuo spazio iCloud privato. I backup contengono foto e impostazioni. Il ripristino sostituisce i dati locali e, se la sincronizzazione è attiva, li unisce a quelli di iCloud.",
       "picwell_data": "Dopo il consenso all’avviso IA, Picwell invia a Google Gemini tramite i nostri server il testo e le foto o gli schizzi scelti necessari alla generazione. Salviamo dati in ingresso e risultati nell’account per sincronizzarli e riutilizzarli, acquisti per il saldo e token del dispositivo per notifiche facoltative. I dati diagnostici aiutano a risolvere errori. Nessun uso per addestrare modelli o tracciare pubblicità. Puoi disattivare le notifiche nelle impostazioni di sistema. Dopo il periodo di recupero dell’account, programmiamo la cancellazione di opere e file, salvo obblighi di legge.",
       "delete_label": "Guida alla cancellazione dell'account"
     },
@@ -661,6 +668,7 @@
       "sec8_title": "8. お問い合わせ",
       "sec8_desc": "本プライバシーポリシーに関するご質問、ご意見、ご提案がございましたら、またはお客様の個人情報が不適切に取り扱われていると思われる場合は、以下の方法でご連絡ください：",
       "footer": "&copy; 2026. All Rights Reserved.",
+      "luceon_data": "Luceon のアカウントは不要です。作品と下書きは端末に保存されます。iCloud 同期は初期設定ではオフです。 作業、デザイン、および写真のコピーをプライベートiCloudに同期します。 写真のサイズは端末上で調整されます。同期がオンの場合、作品や下書きに含まれる写真のコピーが自分の iCloud に保存されます。バックアップには写真と設定が含まれます。復元すると端末内のデータが置き換わり、同期がオンなら iCloud のデータと統合されます。",
       "picwell_data": "AI に関する説明に同意すると、Picwell は生成に必要な文章、選択した写真やスケッチを当社サーバー経由で Google Gemini に送信します。同期と再利用のため入力と結果をアカウントに保存し、購入履歴はコイン管理、端末トークンは任意の通知、診断情報は不具合調査に使用します。モデルの学習や広告追跡には使用しません。通知は端末の設定で無効にできます。退会の猶予期間後、法定保存分を除き、作品と関連ファイルの削除を手配します。",
       "delete_label": "アカウント削除ガイド"
     },
@@ -744,6 +752,7 @@
       "sec8_title": "8. 문의하기",
       "sec8_desc": "본 개인정보처리방침에 관한 질문, 의견, 제안이 있으시거나, 귀하의 개인정보가 부적절하게 처리되고 있다고 생각되시면, 다음 방법으로 연락해 주시기 바랍니다:",
       "footer": "&copy; 2026. All Rights Reserved.",
+      "luceon_data": "Luceon 계정은 필요하지 않습니다. 작품과 초안은 기기에 저장되며 iCloud 동기화는 기본적으로 꺼져 있습니다. 작업, 디자인 및 그들의 사진 복사본을 개인 iCloud에 동기화합니다. 삭제 또한. 사진 크기는 기기에서 조정됩니다. 동기화가 켜져 있으면 작품과 초안에 포함된 사진의 사본이 개인 iCloud에 저장됩니다. 백업에는 사진과 설정이 포함됩니다. 복원하면 기기의 데이터가 교체되며, 동기화가 켜져 있으면 iCloud 데이터와 병합됩니다.",
       "picwell_data": "AI 처리 안내에 동의하면 Picwell은 생성에 필요한 글, 선택한 사진과 스케치를 서버를 통해 Google Gemini에 전송합니다. 동기화와 재사용을 위해 입력 자료와 결과를 계정에 저장하며 구매 내역은 코인 관리에, 기기 토큰은 선택 알림에, 진단 정보는 오류 해결에 사용합니다. 모델 학습이나 광고 추적에는 사용하지 않습니다. 기기 설정에서 알림을 끌 수 있습니다. 계정 삭제 유예 기간이 끝나면 법적 보관 의무가 있는 자료를 제외하고 작품과 관련 파일을 삭제하도록 처리합니다.",
       "delete_label": "계정 삭제 가이드"
     },
@@ -827,6 +836,7 @@
       "sec8_title": "8. Fale Conosco",
       "sec8_desc": "Se tiver dúvidas, comentários ou sugestões sobre esta Política de Privacidade, ou se acreditar que os seus dados pessoais foram tratados de forma inadequada, contacte-nos através do seguinte método:",
       "footer": "&copy; 2026. Todos os direitos reservados.",
+      "luceon_data": "O Luceon não exige conta. Criações e rascunhos são salvos no dispositivo. A sincronização com o iCloud vem desativada por padrão. Sincronize trabalhos, desenhos e suas cópias de fotos para o seu iCloud privado. As fotos são redimensionadas no dispositivo. Com a sincronização ativada, cópias das fotos em criações e rascunhos são armazenadas no seu iCloud privado. Os backups incluem fotos e ajustes. A restauração substitui os dados locais e os mescla com o iCloud se a sincronização estiver ativa.",
       "picwell_data": "Com seu consentimento no aviso de IA, o Picwell envia ao Google Gemini pelos nossos servidores o texto e as fotos ou esboços selecionados necessários à geração. Guardamos entradas e resultados na conta para sincronização e reutilização, compras para o saldo e tokens do dispositivo para notificações opcionais. Diagnósticos ajudam a corrigir erros. Não usamos esses dados para treinar modelos ou rastrear anúncios. Desative notificações nos ajustes do sistema. Após o prazo de recuperação da conta, programamos a exclusão das obras e arquivos, ressalvadas as obrigações legais.",
       "delete_label": "Guia de Exclusão de Conta"
     },
@@ -910,6 +920,7 @@
       "sec8_title": "8. Свяжитесь с нами",
       "sec8_desc": "Если у вас есть вопросы, комментарии или предложения по настоящей Политике конфиденциальности, или если вы считаете, что ваша личная информация была обработана ненадлежащим образом, свяжитесь с нами через следующий способ:",
       "footer": "&copy; 2026. Все права защищены.",
+      "luceon_data": "Для Luceon не нужна учётная запись. Работы и черновики хранятся на устройстве. Синхронизация с iCloud по умолчанию отключена. Синхронизируйте работы, рисунки и их копии в частный iCloud. Сорт также. Размер фото изменяется на устройстве. При включённой синхронизации копии фото из работ и черновиков хранятся в вашем личном iCloud. Резервные копии содержат фото и настройки. При восстановлении локальные данные заменяются и объединяются с данными iCloud, если синхронизация включена.",
       "picwell_data": "После согласия с уведомлением об ИИ Picwell передаёт через наши серверы в Google Gemini нужные для генерации текст, выбранные фото и эскизы. Ввод и результаты хранятся в аккаунте для синхронизации и повторного использования, покупки — для учёта монет, токены устройства — для необязательных уведомлений. Диагностика помогает исправлять ошибки. Данные не используются для обучения моделей и рекламного отслеживания. Уведомления отключаются в настройках системы. По истечении срока восстановления аккаунта мы планируем удаление работ и файлов, кроме требуемых законом данных.",
       "delete_label": "Руководство по удалению учетной записи"
     },
@@ -993,6 +1004,7 @@
       "sec8_title": "๘. ติดต่อเรา",
       "sec8_desc": "หากคุณมีข้อสงสัย ข้อคิดเห็น หรือข้อเสนอแนะเกี่ยวกับนโยบายความเป็นส่วนตัวนี้ หรือหากคุณเชื่อว่าข้อมูลส่วนบุคคลของคุณถูกจัดการอย่างไม่เหมาะสม โปรดติดต่อเราผ่านวิธีการดังต่อไปนี้:",
       "footer": "&copy; ๒๐๒๖. สงวนลิขสิทธิ์",
+      "luceon_data": "Luceon ไม่ต้องใช้บัญชี ผลงานและแบบร่างจะบันทึกในอุปกรณ์ การซิงค์ iCloud ปิดอยู่ตามค่าเริ่มต้น การซิงค์ทํางานการออกแบบและสําเนาของพวกเขาไปยัง iCloud ของคุณส่วนตัว การซิงค์การซิงค์ นอกจากนี้ การปิดการใช้งานนี้จะช่วยให้สําเนาที่มีอยู่ แอปปรับขนาดรูปภาพบนอุปกรณ์ เมื่อเปิดการซิงค์ สำเนารูปภาพในผลงานและฉบับร่างจะเก็บไว้ใน iCloud ส่วนตัวของคุณ ข้อมูลสำรองมีรูปภาพและการตั้งค่า การกู้คืนจะแทนที่ข้อมูลบนอุปกรณ์และรวมกับข้อมูลใน iCloud หากเปิดการซิงค์",
       "picwell_data": "เมื่อยอมรับคำชี้แจง AI แล้ว Picwell จะส่งข้อความ รูปถ่ายและภาพร่างที่เลือกซึ่งจำเป็นต่อการสร้างภาพผ่านเซิร์ฟเวอร์ของเราไปยัง Google Gemini เราบันทึกข้อมูลที่ป้อนและผลลัพธ์ในบัญชีเพื่อซิงค์และใช้ซ้ำ เก็บประวัติการซื้อเพื่อจัดการเหรียญ โทเคนอุปกรณ์เพื่อส่งการแจ้งเตือนตามที่เลือก และข้อมูลวินิจฉัยเพื่อแก้ข้อผิดพลาด ไม่ใช้ข้อมูลเพื่อฝึกโมเดลหรือติดตามโฆษณา ปิดการแจ้งเตือนได้ในการตั้งค่าระบบ เมื่อพ้นระยะกู้คืนบัญชี เราจะกำหนดการลบผลงานและไฟล์ที่เกี่ยวข้อง ยกเว้นข้อมูลที่กฎหมายกำหนดให้เก็บไว้",
       "delete_label": "คู่มือการลบบัญชี"
     },
@@ -1076,6 +1088,7 @@
       "sec8_title": "8. Bizimle İletişime Geçin",
       "sec8_desc": "Bu Gizlilik Politikası hakkında sorularınız, yorumlarınız veya önerileriniz varsa veya kişisel bilgilerinizin uygunsuz şekilde işlendiğini düşünüyorsanız, lütfen aşağıdaki yöntemle bizimle iletişime geçin:",
       "footer": "&copy; 2026. Tüm hakları saklıdır.",
+      "luceon_data": "Luceon hesap gerektirmez. Çalışmalar ve taslaklar cihazda saklanır. iCloud eşzamanlaması varsayılan olarak kapalıdır. İşleri, tasarımları ve fotoğraf kopyalarını özel iCloud'a senkronize edin. Fotoğraflar cihazda yeniden boyutlandırılır. Eşzamanlama açıksa eserlerdeki ve taslaklardaki fotoğraf kopyaları özel iCloud alanınızda saklanır. Yedekler fotoğrafları ve ayarları içerir. Geri yükleme, cihazdaki verileri değiştirir ve eşzamanlama açıksa bunları iCloud verileriyle birleştirir.",
       "picwell_data": "Yapay zekâ bildirimini onayladığınızda Picwell, gerekli metni ve seçilen fotoğraf veya eskizleri sunucularımız aracılığıyla Google Gemini’ye iletir. Girdileri ve sonuçları eşitleme ve yeniden kullanım için hesapta, satın alma kayıtlarını bakiye için, cihaz belirteçlerini isteğe bağlı bildirimler için saklarız. Tanılama verileri hataları çözmeye yardımcı olur. Veriler model eğitimi veya reklam takibinde kullanılmaz. Bildirimleri sistem ayarlarından kapatabilirsiniz. Hesap kurtarma süresi sonunda yasal zorunluluklar dışında eserlerin ve dosyaların silinmesini planlarız.",
       "delete_label": "Hesap Silme Kılavuzu"
     },
@@ -1159,6 +1172,7 @@
       "sec8_title": "8. Liên hệ với chúng tôi",
       "sec8_desc": "Nếu bạn có bất kỳ câu hỏi, nhận xét hoặc đề xuất nào về Chính sách Quyền riêng tư này, hoặc nếu bạn tin rằng thông tin cá nhân của mình đã bị xử lý không đúng cách, vui lòng liên hệ với chúng tôi qua phương thức sau:",
       "footer": "&copy; 2026. Đã đăng ký bản quyền.",
+      "luceon_data": "Luceon không yêu cầu tài khoản. Tác phẩm và bản nháp được lưu trên thiết bị. Đồng bộ hóa iCloud mặc định bị tắt. Đồng bộ các công việc, bản vẽ và bản sao ảnh của họ với iCloud riêng của bạn. xóa đồng bộ cũng. Ảnh được đổi kích thước trên thiết bị. Khi bật đồng bộ, bản sao ảnh trong tác phẩm và bản nháp được lưu trong iCloud riêng của bạn. Bản sao lưu chứa ảnh và cài đặt. Khôi phục sẽ thay thế dữ liệu cục bộ và hợp nhất với dữ liệu iCloud nếu đã bật đồng bộ.",
       "picwell_data": "Sau khi bạn đồng ý với thông báo AI, Picwell gửi văn bản và ảnh hoặc bản phác thảo đã chọn cần cho việc tạo ảnh qua máy chủ của chúng tôi đến Google Gemini. Dữ liệu đầu vào và kết quả được lưu theo tài khoản để đồng bộ và dùng lại, lịch sử mua để quản lý xu và mã thiết bị để gửi thông báo tùy chọn. Dữ liệu chẩn đoán giúp xử lý lỗi. Chúng tôi không dùng dữ liệu này để huấn luyện mô hình hay theo dõi quảng cáo. Bạn có thể tắt thông báo trong cài đặt hệ thống. Hết thời hạn khôi phục tài khoản, chúng tôi lên lịch xóa tác phẩm và tệp liên quan, trừ khi pháp luật yêu cầu lưu giữ.",
       "delete_label": "Hướng dẫn xóa tài khoản"
     },
@@ -1242,6 +1256,7 @@
       "sec8_title": "八、联系我们",
       "sec8_desc": "如您对本隐私协议有任何疑问、意见或建议，或您发现您的个人信息可能被不当处理，欢迎通过以下方式与我们联系：",
       "footer": "&copy; 2026. All Rights Reserved.",
+      "luceon_data": "Luceon 无需注册账号。作品和草稿保存在本机，iCloud 同步默认关闭。 开启后，作品、草稿和其中的相片副本会同步到私人 iCloud。删除也会同步。关闭后保留已有副本。 相片在本机缩小。仅在开启同步后，作品和草稿中的相片副本才会随作品存入私人 iCloud。备份含相片和设置。恢复会替换本机数据，开启同步时会与云端合并。",
       "picwell_data": "首次生成前，Picwell 会请你确认 AI 处理说明。确认后，我们通过服务器将本次生成所需的文字、选定照片及草图发送给 Google Gemini。输入素材和结果关联账号保存，用于同步与再创作；购买记录用于管理金币，设备令牌用于可选通知，诊断信息用于排查故障。我们不将这些数据用于模型训练或广告追踪。你可在系统设置中关闭通知。账号注销冷静期结束后，我们安排清理作品及相关文件，依法须保留的数据除外。",
       "delete_label": "账号注销说明"
     },
@@ -1325,6 +1340,7 @@
       "sec8_title": "八、聯繫我們",
       "sec8_desc": "如您對本隱私協議有任何疑問、意見或建議，或您發現您的個人信息可能被不當處理，歡迎通過以下方式與我們聯繫：",
       "footer": "&copy; 2026. All Rights Reserved.",
+      "luceon_data": "Luceon 無需註冊帳號。作品和草稿儲存在本機，iCloud 同步預設關閉。 開啟後，作品、草稿和其中的相片副本會同步至私人 iCloud。刪除也會同步。關閉後保留已有副本。 相片在本機縮小。僅在開啟同步後，作品和草稿中的相片副本才會隨作品存入私人 iCloud。備份含相片和設定。還原會替換本機資料，開啟同步時會與雲端合併。",
       "picwell_data": "首次生成前，Picwell 會請你確認 AI 處理說明。確認後，我們透過伺服器將生成所需的文字、選取的相片及草圖傳送給 Google Gemini。輸入素材與結果會連結帳號儲存，用於同步及再次創作；購買紀錄用於管理金幣，裝置權杖用於選用通知，診斷資訊用於排除故障。我們不將這些資料用於模型訓練或廣告追蹤。可在系統設定關閉通知。帳號刪除緩衝期結束後，我們會安排清除作品及相關檔案，依法須保留的資料除外。",
       "delete_label": "帳號註銷說明"
     }
